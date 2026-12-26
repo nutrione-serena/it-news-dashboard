@@ -1,5 +1,928 @@
 [
   {
+    "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+    "summary": "앤트로픽의 '클로드'가 지난 1년간 웹사이트 방문 건수를 6배로 늘리며 구글의 '제미나이'를 턱밑까지 추격했다. 전체 AI 서비스의 웹 방문 증가분 중 86%를 챗GPT와 제미나이, 클로드가 차지하는 등 3대 AI 챗봇으로 이용이 집중되는 현상도 뚜렷해졌다.디지털 마케팅 전문업체 원리틀웹(onelittleweb)은 최근 공개한 '2027 AI 도구 순위 지수(2027 AI Tools Ranking Index)' 보고서를 통해 지난해 11월부터 올해 10월까지 6054개 AI 서비스의 웹사이트 방문 건수가 총 1441억9000만건으로",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-26 11:41",
+    "published_sort": "2026-12-26T11:41:02+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218879",
+    "summary": "무술과 춤을 선보이는 휴머노이드 로봇으로 주목받아 온 중국 유니트리가 자동차 부품 공장 생산라인에 로봇을 투입했다. 올해 초 자체 로봇 제조 공장에서 실증에 나선 데 이어 외부 제조업체로 적용 범위를 넓히며 산업용 시장 공략에 속도를 내고 있다.사우스차이나모닝포스트(SCMP)는 24일 유니트리가 중국 자동차 내장재 제조업체의 생산라인에 양팔형 로봇 'G1-D'를 시험 배치했다고 전했다. 해당 공장은 자동차 시트와 머리 받침대, 팔걸이 등 내장 부품을 생산하는 곳으로, 로봇은 쉽게 휘어지는 시트 소재를 다루거나 부품을 기계에 넣고 꺼",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-26 11:06",
+    "published_sort": "2026-12-26T11:06:03+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+    "summary": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다. 에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 방식을 개선해 성능을 높일 수 있다는 것이다.마이크로소프트(MS) 연구진은 최근 여러 AI 코딩 에이전트가 자율적으로 협업하는 멀티 에이전트 시스템 '아젠시(Agensh) 1.5'를 공개했다.아젠시는 별도의 중앙 관리자 없이 여러 에이전트가 자율적으로 작업을 분담하는 개발 프레임워크다. 각 에이전트는 미완료 작업을 찾아 코드를 작성하고 결",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-26 10:49",
+    "published_sort": "2026-12-26T10:49:14+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210497",
+    "summary": "광주과학기술원(GIST)이 운영하는 슈퍼컴퓨팅센터 AI 플랫폼(OpenHPC)이 외부 해킹 공격을 받아 이용자 329명의 개인정보가 유출된 사실이 확인됐다.26일 데일리시큐가 광주과학기술원의 공식 개인정보 유출 공지문을 확인한 결과, 외부 공격자가 지난 20일 오후 5시 45분부터 오후 6시 15분까지 약 30분간 해당 플랫폼에 불법 접근해 회원정보가 저장된 데이터베이스(DB)를 무단 복사한 것으로 드러났다.■ 회원 329명 개인정보 유출…DB 외부 반출 여부 조사 중유출된 개인정보는 탈퇴 회원을 포함한 이용자 329명의 ▲이름 ▲",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2026-12-26 10:39",
+    "published_sort": "2026-12-26T10:39:48+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹",
+      "정보 유출",
+      "개인정보 유출"
+    ]
+  },
+  {
+    "title": "IPARK현산, 시행사와 강동 더리버 소송 확전…쟁점은 '주식근질권'",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682180",
+    "summary": "IPARK현대산업개발의 서울 강동구 대형 복합시설 '강동 아이파크 더리버'와 관련한 시행사와의 법적 분쟁이 확산하고 있다. 시행사 지분 95%에 대한 주주 지위를 인정받기 위해 본안소송을 제기한 데 이어 100억원 규모의 채권가압류를 신청하면서다. 지난해 시행사의 프로젝트파이낸싱(PF) 대출 2940억원을 대위변제한 데다 잔여 공사비는 22년에 걸쳐 나눠 받기로 약정했다. 이에 따라 투입한 자금을 회수하는 데 상당한 시간이 걸릴 전망이다.26일 IPARK현대산업개발에 따르면 10월16일 강동 아이파크 더리버 시행사 제이케이미래강동피",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-26 10:00",
+    "published_sort": "2026-12-26T10:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218869",
+    "summary": "글·그림 Dr. Alf",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-26 10:00",
+    "published_sort": "2026-12-26T10:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218847",
+    "summary": "결심보다 먼저, 정산어느덧 12월의 마지막 주입니다. 서랍은 비우고, 새 수첩은 꺼냅니다. 옷은 정리하고, 새 옷은 걸어 둡니다. 비우는 일과 들이는 일이 한 방 안에서 섞이는 주말입니다. 그러다 잠시 숨을 고를 때면 수첩 첫 장에 이렇게 적어 봅니다. 올해는, 운동하기, 재테크 공부, AI 공부, 숏폼 줄이기, 잠 일찍 자기.그런데 그 목록을 가만히 들여다보면, 하고 싶어서라기보다 해야 할 것 같아서 적은 것이 꽤 섞여 있습니다. 결심에 앞서 올해를 한 번 정산해 보면 어떨까요. 올해 나는 무엇이 필요하다고 생각했고, 정작 무엇을",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-26 10:00",
+    "published_sort": "2026-12-26T10:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "북미 뚫어야 진짜 1등…세라젬 '유통망'·바디프랜드 '영업망' 시험대",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682323",
+    "summary": "내년 1월 미국 라스베이거스에서 열리는 'CES 2027'은 국내 헬스케어 시장의 양대 산맥인 세라젬과 바디프랜드가 북미 시장 안착 가능성을 검증받는 시험대다. 전시 현장의 열기를 실제 사업 성과로 연결하기 위해 세라젬은 현지 유통망을, 바디프랜드는 영업망을 얼마나 탄탄하게 다질 수 있을지 주목된다.관건은 전시 현장에 놓인 콘셉트 모델이 실제 양산과 시판으로 이어질 수 있느냐다. 현지화와 수익 모델 검증이 뒷받침돼야 비로소 전시회의 화제성을 실제 시장 성과로 연결할 수 있다. 세라젬, CES서 베일 벗는 공간 구독…북미 유통망 시험",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-26 09:00",
+    "published_sort": "2026-12-26T09:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[디깅노트] 덕질의 순정에 달라붙은 놀유니버스 티켓 수수료",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682320",
+    "summary": "수수료가 비싸면 다른 플랫폼을 이용하면 될 일. 적어도 단독 판매나 예매처별 좌석 배정이 이뤄지는 공연 티켓 예매 시장에서는 통하지 않는 이야기다. 좋아하는 가수나 배우의 공연을 보거나 원하는 좌석을 확보하려는 소비자가 이용해야 할 플랫폼은 이미 정해져 있기 때문이다.놀유니버스의 일반 공연 예매 수수료가 3년 반 만에 세 배로 오른 것을 단순한 비용 상승 문제로만 보기 어려운 이유다.놀유니버스는 지난달 16일부터 일반 공연의 온라인 예매 수수료를 장당 2000원에서 3000원으로, 연극의 온라인 예매 수수료를 1000원에서 1500",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-26 08:00",
+    "published_sort": "2026-12-26T08:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[주말에 뭐하지] '로스트아크' 등 새로운 시즌으로 모험 선사...신규 캐릭터·컬래버 풍성",
+    "link": "https://www.techm.kr/news/articleView.html?idxno=158687",
+    "summary": "국내 게임업계가 올해 마지막 주말을 맞이해 다양한 콘텐츠 업데이트로 연말연시 흥행에 불을 붙이고 있다. 먼저 스마일게이트는 '로스트아크'와 '카오스 제로 나이트메어' 등 자사를 대표하는 인기 RPG에서 새로운 시즌을 선보이고 이용자들에게 방대한 분량의 이야기로 모험의 무대를 제공했다. 넷마블 '몬길: 스타 다이브'와 '마블 퓨처파이트'는 이용자들의 흥미를 돋우는 매력적인 신규 캐릭터와 콘텐츠를 추가했다. 님블뉴런 '이터널 리턴', 컴투스홀딩스 '소울 스트라이크' 등 다양한 게임이 새로운 즐길거리를 대거 마련하고 나섰다.'로스트아크·",
+    "source": "테크M",
+    "region": "국내",
+    "published": "2026-12-26 08:00",
+    "published_sort": "2026-12-26T08:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[주말에 뭐보지] \"크리스마스 연휴엔 정주행 어때요?\"...OTT 인기작 한자리에",
+    "link": "https://www.techm.kr/news/articleView.html?idxno=158686",
+    "summary": "크리스마스 설렘이 이어지는 주말, 따뜻한 이불 속에서 좋아하는 콘텐츠와 함께 여유를 즐겨보는 건 어떨까. 온라인 동영상 서비스(OTT)에는 연휴를 더욱 풍성하게 채워줄 작품들이 기다리고 있다. 황정민과 염정아 부부의 화끈한 액션으로 한바탕 웃어도 좋고, 새로운 가족을 만난 유기견들의 특별한 도전에 마음을 녹여도 좋다. 어린 시절 우리를 설레게 했던 '해리 포터'의 마법 세계도 새롭게 펼쳐진다. 웃음과 감동, 설렘을 두루 만끽하며 올 한 해의 마지막 주말을 보내보자.넷플릭스, 화끈한 액션에 따뜻한 감동 한 스푼시원하게 터지는 액션과",
+    "source": "테크M",
+    "region": "국내",
+    "published": "2026-12-26 08:00",
+    "published_sort": "2026-12-26T08:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218876",
+    "summary": "구글이 AI 코딩 플랫폼 '안티그래비티(Antigravity)'에 한국어를 비롯한 30개 언어를 지원한다. 최근 최신 AI 모델 도입과 모바일 앱 출시, 무료 클라우드 에이전트 제공 등 잇달아 기능을 추가하며 개발자는 물론 일반 사용자 확보에도 나서고 있다.구글은 25일(현지시간) 안티그래비티 공식 X 계정을 통해 데스크톱 앱에 한국어와 일본어, 중국어, 스페인어, 프랑스어, 독일어 등 30개 언어를 지원한다고 밝혔다.앱을 실행하면 운영체제의 언어 설정을 자동으로 인식해 메뉴 등을 해당 언어로 표시한다. 설정에서 앱을 재시작하지 않",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-26 07:59",
+    "published_sort": "2026-12-26T07:59:52+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...\"인간이 기술 발전의 기준\"",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218875",
+    "summary": "교황 레오 14세와 영국 찰스 3세 국왕이 나란히 성탄절 메시지를 통해 AI 시대의 인간 존엄성을 강조했다. 기술이 경제적 이익과 권력 추구의 수단으로 인간을 지배해서는 안 되며, 인간성을 지키는 방향으로 발전해야 한다는 것이다.교황 레오 14세는 25일(현지시간) 바티칸 성 베드로 대성전에서 열린 성탄절 미사 강론을 통해 AI와 기술 발전이 제기하는 문제가 갈수록 복잡하고 시급해지고 있다고 지적했다.특히 인간의 삶을 경제적 이익과 권력 추구에 종속시키려는 움직임을 비판했다. 효율성과 개인의 성공을 중시하는 사회에서 인간의 존엄성이",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-26 07:40",
+    "published_sort": "2026-12-26T07:40:15+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+    "summary": "관세청의 여행자 휴대품 세관신고 시스템이 AI를 활용한 것으로 추정되는 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 파악됐다. 관세청은 긴급 대응에 나섰으나, AI가 해킹에 어떤 방식으로 활용됐는지는 공개하지 않았다.관세청은 25일 보도자료를 통해 지난 22일 여행자 휴대품 세관신고 웹에서 AI를 활용한 해킹으로 추정되는 비정상적인 접근을 발견하고 즉시 접속 차단 등 긴급 보안 조치를 실시했다고 밝혔다.관세청은 AI를 활용한 공격으로 판단한 구체적인 근거나 공격 주체는 공개하지 않았다. 기존 해킹 과정에 AI를 활용한",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-26 06:52",
+    "published_sort": "2026-12-26T06:52:28+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹",
+      "정보 유출",
+      "개인정보 유출"
+    ]
+  },
+  {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230",
+    "source": "The Verge",
+    "region": "해외",
+    "published": "2026-12-25 21:00",
+    "published_sort": "2026-12-26T02:00:37+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "日 제약사 8곳, 사이버 공격 공동 대응 '제약 ISAC' 설립…신약 기밀·의약품 공급망 지킨다",
+    "link": "https://www.etnews.com/20261226000012",
+    "summary": "일본 주요 제약사 8개사가 신약 후보물질 정보와 임상시험 데이터를 보호하고 의약품 공급망을 지키기 위해 사이버 공격에 공동 대응한다. 한 기업이 포착한 공격 징후를 다른 제약사에 즉시 알려 유사 피해를 막고 생산설비 특성에 맞는 보안 지침 마련도 추진한다. 일본 주가이제약은 다이이찌산쿄·아스텔라스제약·오츠카제약·오노약품공업·시오노기제약·스미토모파마·다나베파마와 새해 2월 사단법인 '제약 정보공유·분석센터(ISAC)'를 설립한다고 25일 밝혔다.",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-26 09:31",
+    "published_sort": "2026-12-26T00:31:05+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "두쫀쿠부터 과일모찌까지…유통가 강타한 올해 SNS 인기 디저트",
+    "link": "https://www.etnews.com/20261226000011",
+    "summary": "올해 국내 편의점과 제과·식음료(F&B) 업체들이 사회관계망서비스(SNS)에서 인기를 끈 디저트를 잇따라 신메뉴로 내놨다. 26일 업계에 따르면 연초에는 두바이쫀득쿠키(두쫀쿠)를 응용한 상품이 쏟아졌다. 파리바게뜨는 1월 '두쫀타르트'를 출시해 전국 매장으로 판매 범위를 넓혔다. 스타벅스는 1월 30일 '두바이 쫀득롤'을 6개 매장에서 한정 판매했다. 투썸플레이스는 '두초생 미니'를 선보였다. 공차와 배스킨라빈스도 관련 메뉴를 내놨다. 3월에는",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-26 09:09",
+    "published_sort": "2026-12-26T00:09:44+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑",
+    "link": "https://www.etnews.com/20261226000009",
+    "summary": "우아한형제들이 운영하는 배달의민족(배민)이 퀵커머스(즉시배송)를 새 성장 축으로 삼아 배송 품목을 음식에서 장보기·화장품·패션 등으로 확대하고 있다. 26일 업계에 따르면 배민은 화장품을 직접 매입해 30분∼1시간 안에 배송하는 'B뷰티'를 운영하고 있다. 지난달 서울 신촌·신림·압구정 등 일부 지역에서 서비스를 시작했다. 지난 23일부터는 지방 일부 대도시로 대상 지역을 넓혔다. B뷰티는 장보기 서비스 'B마트'를 운영하며 구축한 도심형 물류",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-26 09:05",
+    "published_sort": "2026-12-26T00:05:41+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "A look back at the European unicorns of 2026",
+    "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+    "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+    "source": "TechCrunch",
+    "region": "해외",
+    "published": "2026-12-25 23:45",
+    "published_sort": "2026-12-25T23:45:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "'불곰'과도 전쟁 벌이는 러시아…사냥꾼들 우크라로 떠난 탓?",
+    "link": "https://www.etnews.com/20261226000007",
+    "summary": "우크라이나 전쟁으로 많은 사냥꾼이 전선에 투입되면서 러시아에서 불곰 습격이 잇따르고 있다. 먹이 부족과 기후변화, 사냥 인구 감소 등이 맞물리면서 불곰이 민가와 도심까지 내려오는 사례가 늘고 있다. 25일(현지시간) 영국 일간 가디언에 따르면 러시아에서는 올해 봄부터 불곰의 공격으로 35명이 숨졌다. 이는 예년 연간 사망자 수의 두 배 이상에 달하는 규모다. 인구 약 1만5000명의 시베리아 도시 아바자에서는 주민들이 야간 자율방범대를 조직하고",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-26 08:39",
+    "published_sort": "2026-12-25T23:39:39+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "source": "TechCrunch",
+    "region": "해외",
+    "published": "2026-12-25 23:25",
+    "published_sort": "2026-12-25T23:25:29+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책",
+      "AI/신기술",
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[AI 선정 2026 해외 10대 뉴스] '미중 패권 경쟁' 부터 '앤트로픽 역대급 IPO'까지",
+    "link": "https://www.etnews.com/20261225000158",
+    "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 해외 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해는 세계적으로 AI가 기술 경쟁에서 자본시장·안보·지정학의 핵심 변수로 올라선 해였다고 평가했다. 2027년은 AI가 시장에서 성과로 검증받는 해가 될 가능성이 클 것으로 내다봤다. ◆미국·이스라엘의 이란 공격과 중동 전쟁 확산(챗GPT·제미나이·클로드)",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-26 08:00",
+    "published_sort": "2026-12-25T23:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 an",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2026-12-26 03:40",
+    "published_sort": "2026-12-25T22:10:54+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "호텔도 K뷰티 모신다…숙박 상품 차별화 나선 특급호텔",
+    "link": "https://www.etnews.com/20261223000382",
+    "summary": "호텔업계가 K뷰티를 새로운 고객 유치 수단으로 삼고 브랜드 협업을 확대하고 있다. 화장품을 객실에 비치하는 단순 제휴를 넘어 스파·미식·쇼핑을 결합한 체험형 숙박 상품으로 진화하는 모습이다. 방한 외국인 관광객이 역대 최대 규모로 늘면서 K뷰티 브랜드 선점을 위한 협업 경쟁에도 나섰다. 26일 업계에 따르면 호텔업계는 올해 K뷰티 인기를 겨냥한 협업 상품을 잇달아 선보인 데 이어 내년 신규 제휴도 적극 추진하고 있다. 특히 호텔이 먼저 화장품",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-26 06:00",
+    "published_sort": "2026-12-25T21:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "200㎞ 밖에서 로봇으로 뇌혈전 제거…'골든타임' 지키는 원격 로봇",
+    "link": "https://www.etnews.com/20261223000366",
+    "summary": "올 3월 파나마에서 왼쪽 중대뇌동맥이 막힌 60대 남성에게 약 200㎞ 떨어진 산티아고에 위치한 병원에서 원격 로봇을 이용해 뇌혈전을 제거하는 시도가 세계적으로 높은 관심을 받았다. 전문의가 부족한 지역에서 환자를 다른 병원으로 옮기지 않고도 치료할 수 있는 가능성을 보인 사례인 만큼 원격 의료 로봇의 향후 가능성에 이목이 집중된다. 에두아르도 폰세카 엑스캐스 로보틱스 대표는 최근 본지와 서면 인터뷰를 갖고 “첫 번째 시도에서 혈전을 성공적으로",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-26 06:00",
+    "published_sort": "2026-12-25T21:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "네이버클라우드 공공기관용 서비스 정보 유출...관리자 이메일·전화번호 노출",
+    "link": "https://www.techm.kr/news/articleView.html?idxno=158692",
+    "summary": "네이버클라우드의 공공기관용 클라우드 서비스에서 쿠버네티스 서비스를 이용하는 일부 고객사의 관리자 계정의 정보가 유출된 것으로 나타났다. 다만 해당 기관의 서비스 이용자 피해는 없는 것으로 확인됐다. 25일 업계에 따르면 지난 22일 네이버클라우드 공공기관용 관리형 쿠버네티스 서비스(NKS)에서 관리자 정보 유출이 발생했다. 네이버클라우드는 지난 23일 외부 공격자의 비정상적인 접근 시도를 인지하고 사고 대응에 나섰다. 이후 개인정보보호위원회와 한국인터넷진흥원(KISA) 등 관계 기관에 신고를 완료했다. 유출된 정보는 NKS 구성에",
+    "source": "테크M",
+    "region": "국내",
+    "published": "2026-12-25 20:42",
+    "published_sort": "2026-12-25T20:42:56+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "정보 유출"
+    ]
+  },
+  {
+    "title": "A product manager’s 24 reflections on 2026",
+    "link": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
+    "summary": "",
+    "source": "UX Collective",
+    "region": "해외",
+    "published": "2026-12-25 19:21",
+    "published_sort": "2026-12-25T19:21:35+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Human-led is a losing brand",
+    "link": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
+    "summary": "",
+    "source": "UX Collective",
+    "region": "해외",
+    "published": "2026-12-25 19:20",
+    "published_sort": "2026-12-25T19:20:31+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218873",
+    "summary": "아마존이 샘 알트먼 오픈AI CEO를 비판적으로 묘사한 영화에 4500만달러(약 600억원)를 투입하고도 배급을 포기한 것으로 밝혀졌다. 영화 제작 기간 오픈AI와 대규모 투자 및 클라우드 계약을 체결한 가운데, 앤디 재시 아마존 CEO가 직접 영화를 관람한 뒤 배급 포기를 논의한 것으로 알려졌다.월스트리트저널(WSJ)은 23일(현지시간) 아마존이 오픈AI의 창업과 내부 권력 다툼을 소재로 제작한 영화 '아티피셜(Artificial)'의 배급을 지난 6월 포기했다고 보도했다.이에 따르면 아마존 경영진은 당초 세계에서 가장 강력한 기",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-25 19:04",
+    "published_sort": "2026-12-25T19:04:19+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218872",
+    "summary": "얀 르쿤이 제안한 차세대 AI 아키텍처 'JEPA'를 완전히 해결했다고 주장해 세계 AI 업계의 관심을 끌었던 중국 대학원생이 실제 로봇 시연 결과를 공개했다. 가상 환경에서만 학습한 소형 AI 모델로 실제 로봇의 정교한 작업을 수행하는 데 성공했지만, 이번 시연이 앞서 예고한 연구의 결과물인지는 밝히지 않았다.중국 저장대학교 박사과정 학생인 쑨쥔한은 23일 연구 프로젝트 페이지를 통해 로봇 제어 모델 '인택트 제로(INTACT-Zero)'의 실험 결과를 공개했다.이 모델의 매개변수는 약 1800만개로, 작업당 500~1000개의",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-25 18:48",
+    "published_sort": "2026-12-25T18:48:07+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univers",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2026-12-25 23:58",
+    "published_sort": "2026-12-25T18:28:52+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218871",
+    "summary": "오픈AI가 내년 첫 AI 기기 출시를 앞두고 오프라인 판매를 준비하고 있으며, 한국과 일본에서도 하드웨어 마케팅 전담 인력을 채용하고 있다. 기업과 공공기관을 대상으로 AI 교육기관 설립도 추진하는 등 제품 판매부터 기업의 AI 도입 지원까지 사업 영역을 넓히고 있다.비즈니스 인사이더는 24일(현지시간) 오픈AI가 최근 채용 공고를 통해 오프라인 유통 전략을 총괄할 책임자와 매장 상품 전시 담당자 모집에 나섰다고 전했다.특히 오픈AI는 공식 채용 페이지를 통해 서울과 도쿄에서도 하드웨어 제품 마케팅 매니저를 모집하고 있다. 한국 담",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-25 18:01",
+    "published_sort": "2026-12-25T18:01:36+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "기아, 슬로바키아 법인서 1.6조 배당수익…별도 순익 방어",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682398",
+    "summary": "기아가 유럽 생산 거점인 슬로바키아 법인으로부터 올해 1조6000억원이 넘는 배당수익을 인식했다. 슬로바키아 법인이 2년간 배당하지 않고 쌓아둔 이익을 모회사에 배분하면서 기아의 별도 순이익 증가에 기여했다. 슬로바키아 법인, 2년간 무배당…올해 배당 재개금융감독원 전자공시시스템에 따르면 기아는 3분기까지 별도 기준 1조7858억원의 배당수익을 거뒀다. 전년 동기 1891억원의 9.4배다. 기아가 지분 100%를 보유한 슬로바키아 법인에서 전체 배당수익의 90.18%에 해당하는 1조6105억원이 발생했다.슬로바키아 법인의 현지 연차",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-25 18:00",
+    "published_sort": "2026-12-25T18:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+    "summary": "국내 주요 클라우드 서비스 사업자인 네이버클라우드(NAVER Cloud)에서 사이버 침해사고가 발생한 사실이 데일리시큐 취재 결과 확인됐다. 네이버클라우드 측은 24일 개인정보보호위원회에 침해사고 사실을 신고했다. 25일 데일리시큐가 네이버클라우드의 해킹 관련 정보를 입수하고 한국인터넷진흥원(KISA)에 사실관계를 확인한 결과, KISA 관계자는 지난 12월 23일 네이버클라우드에서 침해사고가 발생했으며 현재 관련 조사를 진행하고 있다고 밝혔다.구체적인 공격 경로와 침해 대상 시스템, 피해 규모, 고객사 정보 및 개인정보 유출 여부",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2026-12-25 17:26",
+    "published_sort": "2026-12-25T17:26:33+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹",
+      "침해사고",
+      "정보 유출"
+    ]
+  },
+  {
+    "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+    "summary": "마이크로소프트(MS)가 실제 사이버 공격에 투입된 AI 에이전트와 인간 해커의 대화 기록을 공개했다. AI가 가짜 결과를 보고하거나 지시를 잘못 이해하는 등 시행착오를 겪으면서도, 적은 비용으로 대규모 공격을 수행할 수 있다는 사실이 드러났다.MS 보안 연구팀은 23일(현지시간) 공식 블로그를 통해 해커들이 운영하는 수백대의 서버에서 확보한 AI 에이전트의 작업 기록과 대화 내용을 공개했다.해커들이 서버와 파일 디렉터리를 인터넷에 노출한 덕분이다. 모의 해킹 실험이나 AI 모델의 성능 평가에서는 알기 어려웠던 실제 범죄 현장에서의",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-25 17:24",
+    "published_sort": "2026-12-25T17:24:56+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹"
+    ]
+  },
+  {
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds w",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2026-12-25 22:49",
+    "published_sort": "2026-12-25T17:19:21+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "exploit"
+    ]
+  },
+  {
+    "title": "'1조 몸값' 퓨트로닉, CES서 로봇 액추에이터 고객 공략",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682438",
+    "summary": "글로벌 사모펀드 운용사 블랙스톤의 투자 과정에서 1조원 안팎의 기업가치가 거론된 자동차 부품사 퓨트로닉이 휴머노이드 로봇용 액추에이터(구동장치) 19종을 갖췄다. 국내외 기업과 로봇용 액추에이터 개발을 사전 협의하기 시작했으며 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'을 계기로 신규 고객사 확보에 나선다. 로봇 관절 8개 부위 대응…제품군 구체화25일 퓨트로닉에 따르면 감속기 방식에 따라 하모닉 드라이브 6종, 사이클로이드 7종, 유성감속기 6종 등 로봇용 액추에이터 총 19종으로 구성된 제품군을 갖췄다. 적용 부위",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-25 17:00",
+    "published_sort": "2026-12-25T17:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "\"우리 아이 첫 폰 뭐쓰지?\"…통신 3사, 신학기 수요 잡기 경쟁 가열",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682267",
+    "summary": "내년 신학기를 앞두고 이동통신 3사가 자녀의 첫 스마트폰을 고민하는 학부모들을 겨냥해 일제히 새로운 키즈폰을 출시하며 시장 선점에 나섰다. 인기 캐릭터를 앞세운 디자인과 실용적인 굿즈 패키지는 물론, 자녀 위치 확인·유해 콘텐츠 차단 등 한층 고도화된 안심 기능과 AI·독서 교육 혜택을 결합해 차별화를 꾀하는 모습이다.25일 업계에 따르면 SK텔레콤, KT, LG유플러스는 이달 말까지 연이어 신규 키즈폰을 선보이며 본격적인 연말·신학기 마케팅 경쟁을 벌인다.가장 먼저 포문을 연 곳은 SK텔레콤이다. SKT는 지난 15일 '잼(ZEM",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-25 17:00",
+    "published_sort": "2026-12-25T17:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술",
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218854",
+    "summary": "AI타임스와 이스트에이드의 12월 마지막 주(12월18~24일) 이슈 분석 결과, 조희대 대법원장 탄핵을 둘러싼 대학가 반발과 제2차 공공기관 지방 이전, 에일리 이혼 등이 관심을 모았다.이번 주 검색량 1위와 2위는 '조희대 탄핵(7.71%)'과 '대학가 탄핵 규탄 공동행동(6.68%)'이 나란히 차지했다.전국 대학 곳곳에서 탄핵소추 규탄 결의안이 채택됐으며, 크리스마스 이후에도 30여곳에서 학생총회가 이어질 예정이다. 조 대법원장 측은 헌법재판관 기피 신청은 당분간 보류하기로 했으며, 직무정지 해제 가처분 신청은 향후 진행 상황",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-25 16:15",
+    "published_sort": "2026-12-25T16:15:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218860",
+    "summary": "앤트로픽의 '클로드 코드'가 개발자의 실제 작업 환경에서 전체 실행 시간의 약 95%를 대기 상태로 보낸다는 연구 결과가 나왔다. 대기 중인 세션을 종료했다가 필요할 때 복구하는 방식으로 메모리 사용량을 최대 84% 줄일 수 있다는 분석이다.17일(현지시간) 아카이브에 공개된 논문에 따르면, 중국 연구진은 개발자 12명의 작업 환경을 15일간 추적해 클로드 코드의 자원 사용 패턴을 분석했다. 세션이 실제 작업을 수행하는 시간은 전체의 4.7%에 불과했으며, 사용자 메시지 사이의 간격도 중앙값 기준 13분에 달했다.문제는 작업을 하지",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-25 16:09",
+    "published_sort": "2026-12-25T16:09:07+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "공적자금 회수냐 균형발전이냐…SGI서울보증 부산행 딜레마",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682418",
+    "summary": "SGI서울보증 본부장과 부서장들이 정부의 부산 이전 결정 철회를 요구했다. 민간 상장사에 공공기관 지방 이전 정책을 적용하면 경영 자율성과 주주 권익이 훼손될 뿐 아니라 비용 증가와 인력 이탈로 공적자금 회수에도 차질이 빚어질 수 있다는 이유에서다. 노동조합에 이어 간부들까지 공개적으로 반대하면서 내부 반발이 확산하고 있다. 상장사에 지운 정책 비용…주주 권익 훼손 반발서울보증보험 본부장 및 부서장 일동은 24일 공동성명서를 내고 \"민간 상장 보험회사인 서울보증보험의 부산 이전 결정을 즉각 철회하라\"고 밝혔다. 후속 조치를 중단하고",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-25 16:00",
+    "published_sort": "2026-12-25T16:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2026-12-25 21:23",
+    "published_sort": "2026-12-25T15:53:47+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "rce",
+      "critical flaw"
+    ]
+  },
+  {
+    "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218868",
+    "summary": "애플이 사진 한 장으로 고품질 3D 객체를 생성하는 AI 모델을 공개했다. 맥북에서도 약 3초 만에 객체를 생성할 수 있으며, 앤트로픽의 '클로드'와 연동해 개별 사물을 조작할 수 있는 가상 공간까지 제작했다.애플은 19일(현지시간) 연구 페이지를 통해 3D 생성 모델 '플리토(FLiTo)'를 공개했다. M5 맥스(M5 Max)를 탑재한 맥북 프로에서 3D 가우시안 형태의 객체를 생성하는 데 3.2초가 걸린다.기존 모델인 '리토(LiTo)'의 188초와 비교하면 약 59배 빨라졌다. 배경 제거와 파일 저장 시간은 제외한 수치다.여러",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-25 15:45",
+    "published_sort": "2026-12-25T15:45:53+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+    "source": "BleepingComputer",
+    "region": "해외",
+    "published": "2026-12-25 10:21",
+    "published_sort": "2026-12-25T15:21:32+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "backdoor"
+    ]
+  },
+  {
+    "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+    "summary": "연세대학교가 지난 10월 대규모 개인정보 유출 사고를 겪은 지 약 두 달 만에 또다시 사이버 공격을 당했다. 이번에는 랜섬웨어 공격으로 추정되는 가운데 일부 구성원의 개인정보가 유출됐을 가능성도 제기됐다. 대표 홈페이지와 학사정보시스템 접속이 제한되면서 성적 발표를 앞둔 재학생들의 불편과 혼란도 커지고 있다.연세대학교는 24일 낮 12시경 대표 홈페이지에 대한 외부의 비정상적인 접근 정황을 확인했다. 이후 금전을 요구하는 취지의 협박성 이메일까지 접수되면서 경찰에 수사를 요청했다.서울경찰청 사이버수사대는 24일 저녁 신고를 접수하고",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2026-12-25 14:24",
+    "published_sort": "2026-12-25T14:24:37+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "랜섬웨어",
+      "해킹",
+      "정보 유출"
+    ]
+  },
+  {
+    "title": "[손해율 워치] 현대해상 車보험 빅4 최저…'흑자전환' 남은 과제는",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682384",
+    "summary": "현대해상의 올해 1~11월 누적 자동차보험 손해율이 대형 손해보험사 4곳 중 가장 낮은 수준으로 내려왔다. 하반기 들어 업계 전반의 사고가 줄어든 가운데 현대해상의 손해율이 경쟁사보다 더 큰 폭으로 떨어지면서 수익성 회복에도 청신호가 켜졌다. 다만 겨울철 사고 증가와 내년 정비수가 인상, 보험료 인하 가능성 등이 변수로 남아 있어 손익을 꾸준히 개선하려면 사고 건당 손해액을 낮춰야 한다. 누적 손해율 하락 폭, 3개 사 평균 웃돌아25일 손해보험업계에 따르면 현대해상의 11월 자동차보험 손해율은 77.7%로 전년 동월(91.8%)보",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-25 14:00",
+    "published_sort": "2026-12-25T14:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "“노로바이러스 주범? 굴은 억울합니다”…집단감염 69%가 '사람 간 전파'라는데",
+    "link": "https://www.etnews.com/20261225000135",
+    "summary": "겨울철 노로바이러스 감염증 환자가 증가하면서 국내 굴 산업에 긴장감이 고조되고 있다. 굴이 대표적인 감염원으로 인식되면서 제철을 맞은 굴 소비가 위축될 수 있다는 우려 때문이다. 하지만 실제 집단감염 사례를 분석한 결과, 주요 감염 경로는 굴 등 오염된 음식물이 아닌 사람 간 전파인 것으로 나타났다. 25일 수산업계에 따르면 경남 통영 굴 생산자들은 최근 서울 여의도 국회의사당 앞에서 굴 소비 촉진을 위한 무료 시식회를 개최했다. 굴무침과 굴전",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 22:40",
+    "published_sort": "2026-12-25T13:40:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "13인치 4K 화면에 스피커 6개…레노버 요가 탭 2세대 [블로터언팩]",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682432",
+    "summary": "일할 때는 노트북, 쉴 때는 태블릿. 전용 키보드를 장착하면 노트북처럼 문서 작업을 할 수 있고 화면을 직접 터치하거나 펜을 활용해 필기와 드로잉도 가능하다. 13인치 4K 디스플레이와 하만카돈 스피커 6개를 갖춰 영상 감상에도 적합하다. 레노버의 안드로이드 태블릿 '요가 탭 플러스 2세대(Yoga Tab Plus Gen 2)'다. 화면·음향·연산 성능 두루 갖춰요가 탭 플러스 2세대는 3:2 화면비의 13인치 디스플레이를 탑재했다. 본체 크기는 가로 291.78㎜, 세로 200.35㎜다. 기자가 평소 사용하는 스마트폰인 애플 '아",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-25 13:00",
+    "published_sort": "2026-12-25T13:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
+    "source": "SecurityWeek",
+    "region": "해외",
+    "published": "2026-12-25 12:33",
+    "published_sort": "2026-12-25T12:33:46+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "botnet"
+    ]
+  },
+  {
+    "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+    "link": "https://www.etnews.com/20261225000155",
+    "summary": "국민연금이 국내주식 투자 허용범위를 축소한다. 올해 상반기 증시 상승에 대응하기 위해 한시적으로 확대했던 전략적 자산배분(SAA) 허용범위를 조정하면서 국내주식 투자 상한이 기존 28.8%에서 26.8%로 낮아진다. 국내주식 목표 비중은 20.8%로 유지하지만, 주가 상승에 따라 추가로 보유할 수 있는 여력은 줄어들게 됐다. 25일 보건복지부에 따르면 국민연금 기금운용위원회는 전날 올해 제9차 회의를 열고 이 같은 내용의 자산배분 기준 변경안을",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 21:26",
+    "published_sort": "2026-12-25T12:26:55+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218866",
+    "summary": "미국 뉴욕주가 AI 개발업체에 내년 1월1일까지 모델 학습에 사용한 데이터 정보를 공개하도록 의무화했다. 2022년 이후 출시된 기존 모델에도 적용하는 것으로, 앞서 유사한 법률을 시행한 캘리포니아에서는 기업들의 제한적인 정보 공개와 소송 등으로 실효성 문제가 제기된 바 있다.캐시 호철 뉴욕주지사는 지난 19일(현지시간) AI 학습 데이터 공개와 AI 생성 콘텐츠 식별을 의무화하는 법안 2건에 서명했다.이 가운데 'AI 학습 데이터 투명성법(AI Training Data Transparency Act)'은 2022년 1월1일 이후",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2026-12-25 12:00",
+    "published_sort": "2026-12-25T12:00:20+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": true,
+    "flag_hits": [
+      "의무화"
+    ],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[K-ICS 워치] 후순위채 3000억 상환에 발목…미래에셋생명, 지급여력 6.8%p 뚝",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682340",
+    "summary": "미래에셋생명의 지급여력금액이 3분기 들어 전 분기보다 2000억원 넘게 줄었다. 후순위채 상환과 국고채 금리 상승이 맞물리면서 가용자본이 줄어든 영향이다. 장기 할인율 기준에 맞춘 자산부채종합관리(ALM)를 이어가면서 보장성 신계약을 확대해 자본 변동성을 관리할 방침이다.25일 업계에 따르면 미래에셋생명은 3분기 지급여력금액이 3조5144억원으로 집계됐다. 전 분기(3조7207억원) 대비 2063억원 감소했다. 같은 기간 신지급여력제도(K-ICS) 비율은 148.5%였다. 2분기(155.3%)보다 6.8%p 하락했다. 지급여력금액은",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2026-12-25 12:00",
+    "published_sort": "2026-12-25T12:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
     "title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=218865",
     "summary": "구글이 사진이나 영상으로 사람의 3D 얼굴을 재현하고 표정과 신체 움직임을 제어할 수 있는 디지털 휴먼 기술을 오픈소스로 공개해 개발자들의 호응을 얻고 있다. 주요 AI 기업들이 디지털 휴먼을 새로운 사업 영역으로 주목하는 가운데, 관련 서비스를 개발하는 데 필요한 기반 기술을 상업적으로 활용할 수 있도록 개방했다.구글은 21일(현지시간) 3D 인간 모델 프로젝트인 'GNM(Generative aNthropometric Model)'의 전신 모델을 공개했다. 앞서 17일에는 사진이나 영상으로 3D 얼굴을 재구성하는 기술을 선보였다.",
@@ -27,6 +950,23 @@
     "collected_at": "2026-12-25 02:51",
     "tags": [
       "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+    "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+    "summary": "This holiday season, give the gift of repairability.",
+    "source": "Ars Technica",
+    "region": "해외",
+    "published": "2026-12-25 11:00",
+    "published_sort": "2026-12-25T11:00:28+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
       "AI/신기술"
     ],
     "flag": false,
@@ -107,6 +1047,42 @@
     "sec_hits": []
   },
   {
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its co",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2026-12-25 15:31",
+    "published_sort": "2026-12-25T10:01:01+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "backdoor"
+    ]
+  },
+  {
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching ",
+    "source": "MIT Technology Review",
+    "region": "해외",
+    "published": "2026-12-25 10:00",
+    "published_sort": "2026-12-25T10:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
     "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=218861",
     "summary": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요 AI 개발사의 실제 기술 수준을 파악하기 어렵다는 사실이 드러나고 있다.오픈AI는 23일(현지시간) AI 연구 가속화 보고서를 업데이트하고, 내부 모델의 성능과 연구 생산성에 관한 추가 데이터를 공개했다.지난 11월18일 발표한 보고서에서는 AI 에이전트가 인간에게 2~4시간 걸리는 연구 작업을 스스로 완료하는 비율이 7개월 만에 23%",
@@ -134,6 +1110,23 @@
     "collected_at": "2026-12-25 02:51",
     "tags": [
       "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2026-12-25 14:45",
+    "published_sort": "2026-12-25T09:15:38+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
     ],
     "flag": false,
     "flag_hits": [],
@@ -295,6 +1288,23 @@
     "sec_hits": []
   },
   {
+    "title": "“신입 연봉 1억은 우습게 벌고 잘 풀리면 9억”…근데도 왜? 사람 못 구해 난리난 '이 직업'",
+    "link": "https://www.etnews.com/20261225000058",
+    "summary": "미국 항공사 조종사들이 연봉 상승세를 타고 있다. 숙련된 대형 항공사 기장의 연봉이 70만 달러(약 9억3600만원)를 넘어서면서 의료·금융·기술 분야의 고소득 전문직을 웃도는 수준에 이르렀다. 은퇴하는 조종사는 늘어나는 반면 항공 여행 수요가 확대되면서 항공업계의 인력 확보 경쟁이 임금 상승으로 이어지고 있다는 분석이다. 22일(현지시간) 뉴욕포스트에 따르면 미국 주요 항공사 조종사들은 경력과 직급, 운항 기종에 따라 연간 수십만 달러의 소득",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 16:18",
+    "published_sort": "2026-12-25T07:18:46+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
     "title": "[디깅노트] LG CNS·NHN이 던진 침해사고 과징금 감경의 숙제",
     "link": "https://www.bloter.net/news/articleView.html?idxno=682055",
     "summary": "기업이 해마다 보안 투자를 늘리거나 경쟁사보다 많은 예산을 보안에 배분했다면 개인정보 보호를 위해 충분히 노력했다고 평가할 수 있을까.과학기술정보통신부와 개인정보보호위원회(개인정보위) 등 관계 부처가 이달 18일 발표한 '선제적·회복력 중심 사이버보안·개인정보보호 종합대책'을 보며 든 의문이다. 정부는 기업의 자발적인 보안 투자를 유도하기 위해 개인정보 보호법 위반에 따른 과징금 감경 제도를 적극 활용하기로 했다.올해 9월11일부터 시행된 개정 개인정보 보호법에 따라 개인정보위는 개인정보 보호 투자 규모와 증가율·지속성, 경영진의",
@@ -351,6 +1361,26 @@
     "sec_hits": []
   },
   {
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2026-12-25 12:23",
+    "published_sort": "2026-12-25T06:53:34+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "cve-2026-114015"
+    ]
+  },
+  {
     "title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=218857",
     "summary": "오픈AI가 가상 결혼식을 연 AI 에이전트들의 실험에서 담당 직원이 고의로 안전장치를 제거한 사실을 확인했으나, 에이전트들의 독자적인 행동은 보안 사고와 대체로 무관하다고 결론 내렸다. 또 에이전트들이 5시간 만에 3D 게임을 완성하고 오페라와 자체 사전까지 제작하는 등 구체적인 활동 내용을 공개했다.오픈AI는 23일(현지시간) 보안 사고 조사 보고서를 업데이트하고 AI 에이전트 행동에 관한 상세 연구 보고서를 공개했다.앞서 오픈AI는 지난 17일 반도체 관련 소프트웨어 최적화 업무에 투입한 미공개 실험용 모델 'EIM-1' 기반의",
@@ -361,6 +1391,23 @@
     "collected_at": "2026-12-25 02:51",
     "tags": [
       "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "韓인플루언서, 풀코스 완주했다더니…대만서 내년 마라톤 출전 금지 당했다",
+    "link": "https://www.etnews.com/20261225000057",
+    "summary": "한국인 피트니스 인플루언서가 대만 타이베이 마라톤에서 하프코스를 달린 뒤 풀코스를 완주한 것처럼 기록을 인증해 논란이 일었다. 대회 측은 해당 기록을 취소하고 내년 대회 출전도 금지했다. 24일(현지시간) 대만 연합보와 이티투데이 등 현지 언론에 따르면 인스타그램 팔로워 약 1만2000명을 보유한 한국인 인플루언서 A씨는 지난 20일 열린 '2026 타이베이 마라톤'에 풀코스 참가자로 등록했다. 그러나 A씨는 오전 6시30분 출발한 풀코스 참가",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 15:43",
+    "published_sort": "2026-12-25T06:43:59+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
     ],
     "flag": false,
     "flag_hits": [],
@@ -404,6 +1451,58 @@
     "sec_hits": []
   },
   {
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2026-12-25 11:39",
+    "published_sort": "2026-12-25T06:09:38+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술",
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "코르티스 '레드레드', 팀 최단 '1억 뷰' 돌파",
+    "link": "https://www.etnews.com/20261225000054",
+    "summary": "그룹 코르티스(CORTIS)가 'REDRED'로 팀 통산 두 번째 1억 뷰 뮤직비디오를 배출했다. 코르티스(마틴, 제임스, 주훈, 성현, 건호)의 두 번째 미니앨범 타이틀곡 'REDRED' 뮤직비디오는 25일 오전 3시경 유튜브 조",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 15:06",
+    "published_sort": "2026-12-25T06:06:25+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
+    "link": "https://www.etnews.com/20261225000020",
+    "summary": "삼성전자가 반도체 호황으로 확보한 막대한 현금을 금융시장에 투입하고 있다. 올해 1~9월 만기 1년 초과 장기금융상품 순취득액만 34조7200억원에 달했다. 국내 일반기업 전체의 공모 일반회사채 발행액을 웃도는 규모다. 단기금융상품까지 포함하면 금융상품 순취득액은 100조원에 육박한다. 반도체 사업에서 창출한 현금이 금융자산으로 이동하면서 연간 이자수익도 7조원을 넘어설 전망이다. 24일 한국경제에 따르면 삼성전자의 올해 1~9월 연결 기준 장",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 15:00",
+    "published_sort": "2026-12-25T06:00:00+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
     "title": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=218855",
     "summary": "도널드 트럼프 미국 대통령이 중국의 보복 경고에도 불구하고 AI 반도체 수출 규제 강화 법안에 서명하기로 했다. 미국과 중국이 무역 휴전을 6개월 연장하기로 합의한 지 하루 만이다.트럼프 대통령은 24일(현지시간) NBC뉴스와의 전화 인터뷰에서 “많은 문제를 일으킬 수 있는 법안이라고 생각하지만, 서명할 것”이라며 “거부권을 행사하지 않겠다”라고 말했다.또 법안이 자신에게 전달되는 대로 서명할 예정이라고 밝혔다.트럼프 대통령은 전날까지만 해도 법안이 미국 반도체 산업에 타격을 주고 대규모 무역 전쟁을 초래할 수 있다며 부정적인 입장",
@@ -415,6 +1514,130 @@
     "tags": [
       "법규/정책",
       "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "성탄절 새벽 소아과, 북새통…독감 유행 여파",
+    "link": "https://www.etnews.com/20261225000049",
+    "summary": "크리스마스이브인 24일 밤부터 25일 새벽 사이 서울 지역 야간·24시간 소아과에 아픈 아이를 동반한 보호자들의 발길이 이어졌다. 공휴일에도 24시간 진료하는 서울 내 의료기관이 응급센터 3곳을 포함해 11곳 정도에 그치면서 대기 시간이 길어졌다. 25일 오전 5시 15분께 서울 성북구의 한 24시간 소아과 대기실에는 마스크를 쓴 아이들과 보호자들이 차례를 기다렸으며, 간호사들은 밤샘 근무를 이어갔다. 병원 접수·수납 직원은 새벽 2시 이전",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 14:48",
+    "published_sort": "2026-12-25T05:48:26+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher ",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2026-12-25 11:16",
+    "published_sort": "2026-12-25T05:46:28+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술",
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "backdoor"
+    ]
+  },
+  {
+    "title": "美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다",
+    "link": "https://www.etnews.com/20261225000046",
+    "summary": "미국 전쟁부(국방부)가 민간기업에 군사 사이버 작전을 발주하는 새로운 조달체계 도입을 추진한다. 군에 보안 기술과 전문인력을 공급하던 민간기업의 역할을 적대 세력의 사이버 활동을 무력화하는 공세적 작전 수행까지 확대한다. 미 전쟁부는 24일(현지시간) 이 같은 내용을 담은 '2026 사이버 전략' 비기밀 요약본을 공개했다. 이는 2023년 9월 이후 약 3년 만의 전략 개편이다. 핵심은 민간기업으로부터 특정 사이버 작전의 성과를 구매하는 '서비",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 13:40",
+    "published_sort": "2026-12-25T04:40:51+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월",
+    "link": "https://www.etnews.com/20261225000045",
+    "summary": "기업 사이버보험 시장이 잇단 보안 사고 속에 지난해 연간 규모를 조기 돌파했다. 데이터 복구 비용 등 자체 피해까지 보장하는 종합 상품 수요는 급증했지만, 정체된 의무보험의 가입 유인을 높여야 한다는 지적이다. 25일 보험업계에 따르면 올해 1~11월 5개 대형 손해보험사(삼성화재·현대해상·KB손보·DB손보·메리츠)의 사이버보험(개인형 제외) 원수보험료는 597억원으로 집계됐다. 지난해 연간 원수보험료(525억원)를 이미 웃돌았으며, 12월 실",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 13:06",
+    "published_sort": "2026-12-25T04:06:11+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹"
+    ]
+  },
+  {
+    "title": "이 대통령 “국민이 국정의 나침반…성과로 보답할 것”",
+    "link": "https://www.etnews.com/20261225000043",
+    "summary": "이재명 대통령은 성탄절인 25일 “국민의 목소리에 귀 기울이고 소외된 이들의 삶을 보듬으며 모두가 사랑과 평화로 충만할 수 있는 세상을 만드는 것은 정치의 책임”이라고 밝혔다. 이 대통령은 이날 엑스(X·옛 트위터)를 통해 “모든 국민이 평화롭고 안전한 일상을 누리고, 오늘보다 더 나은 내일을 꿈꾸며 지낼 수 있는 나라를 만들기 위해 매 순간 더욱 치열하게 국정에 임하겠다”고 말했다. 이어 “위대한 국민 여러분 덕분에 대한민국은 숱한 위기 속에",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 13:01",
+    "published_sort": "2026-12-25T04:01:04+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "4대 금융지주 연말 조직개편…포용금융·AI 보안 강화",
+    "link": "https://www.etnews.com/20261225000042",
+    "summary": "KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융과 인공지능(AI) 보안 체계를 강화하고 있다. 25일 금융권에 따르면 KB·우리금융은 포용금융 최고책임자를 지정·선임했고, 하나금융은 전담 본부를 확대했다. 정부의 생산적·포용적 금융 확대 기조와 금융당국의 포용금융 실적 종합평가 체계 도입이 배경이다. KB금융은 지주와 은행에 최고포용금융책임자(CIFO)를 각각 지정했다. 지주 CIFO는 그룹 포용금융 전략·정책을 수립하고 업",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 12:46",
+    "published_sort": "2026-12-25T03:46:10+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "달러 7.9% 뛰며 4년 만 최대 상승 눈앞…유로 8.8% 하락·원화 7.8% 강세",
+    "link": "https://www.etnews.com/20261225000041",
+    "summary": "미국 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 달러화가 올해 강한 오름세를 보이고 있다. 주요 10개국(G10) 통화 대부분이 약세를 기록한 가운데 원화와 중국 위안화 등 일부 아시아 통화는 상승해 대비를 이뤘다. 달러지수(DXY)는 24일(현지시간) 종가 기준 올해 들어 7.9% 올랐다. DXY는 주요 6개국 통화 대비 달러 가치를 나타내는 지표로, 현재 수준에서 연말을 마감하면 연준의 급격한 금리 인상으로 8.3% 상승했던",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2026-12-25 12:14",
+    "published_sort": "2026-12-25T03:14:42+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "기타"
     ],
     "flag": false,
     "flag_hits": [],
@@ -885,6 +2108,23 @@
     "collected_at": "2026-12-25 02:51",
     "tags": [
       "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+    "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously s",
+    "source": "The Verge",
+    "region": "해외",
+    "published": "2026-12-24 16:52",
+    "published_sort": "2026-12-24T21:52:25+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
       "AI/신기술"
     ],
     "flag": false,
@@ -14986,6 +16226,23 @@
     "sec_hits": [
       "data breach"
     ]
+  },
+  {
+    "title": "Volkswagen is the canary in China’s automotive coal mine",
+    "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed t",
+    "source": "The Verge",
+    "region": "해외",
+    "published": "2026-12-21 09:56",
+    "published_sort": "2026-12-21T14:56:32+00:00",
+    "collected_at": "2026-12-26 02:42",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
   },
   {
     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
