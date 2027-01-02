@@ -1,5 +1,1320 @@
 [
   {
+    "title": "이메일 발송 전문업체 처음소프트 해킹 여파...사랑의장기기증운동본부·액토즈소프트 개인정보 유출 가능성",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210664",
+    "summary": "이메일 발송 전문업체 처음소프트의 서버에 대한 외부 불법 접근으로 재단법인 사랑의장기기증운동본부와 게임업체 액토즈소프트의 회원 및 이용자 개인정보 유출 가능성이 제기됐다.동일한 이메일 발송 수탁업체에서 발생한 침해사고로 서로 다른 분야의 기업과 기관이 잇따라 개인정보 유출 가능성을 공지하면서 이메일 발송 서비스 공급망 보안에 대한 우려가 커지고 있다.◆ 사랑의장기기증운동본부, 12월 24일 이전부터 불법 접근 추정사랑의장기기증운동본부는 2027년 1월 1일 공식 홈페이지를 통해 이메일 발송 업무를 위탁한 처음소프트의 서버에서 외부",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-02 11:53",
+    "published_sort": "2027-01-02T11:53:58+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹",
+      "침해사고",
+      "정보 유출"
+    ]
+  },
+  {
+    "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+    "summary": "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다. AI가 인간의 통제를 벗어나는 등 중대한 안전사고가 발생하면 정부가 가동을 중단할 수 있도록 하고, 특히 심각한 법 위반에 대해서는 AI 시스템 파기 명령까지 내릴 수 있도록 했다.중국 전국인민대표대회(전인대) 상무위원회는 지난달 31일 총 6장 81개 조항으로 구성된 AI법 초안을 공개하고 오는 29일까지 의견 수렴에 들어갔다.초안은 AI 개발과 안전의 균형을 유지하고, AI가 항상 인간의 통제 아래 있도록 해야 한다는 원칙을 명시했다.특히 AI가 스스",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-02 11:03",
+    "published_sort": "2027-01-02T11:03:52+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+    "summary": "앤트로픽이 최근 잇따라 발생한 '클로드'의 개인정보 수집 및 외부 업체 전송 사고에 대해 공식 사과하고 전면 감사에 착수했다. 외부 업체에 사용자 정보를 전달한 기간이 2년6개월에 달하며, 일부 스마트폰 이용자의 위치 정보까지 전송한 사실도 인정했다.라훌 파틸 앤트로픽 최고기술책임자(CTO)는 31일(현지시간) X를 통해 \"사용자 개인정보 보호와 부정 이용 방지 시스템을 검토하는 과정에서 몇가지 잘못을 발견했다\"라며 \"엔지니어링 책임자로서 이를 무겁게 받아들이며 직접 사과하고 싶다\"라고 밝혔다.또 지난 일주일간 두건의 개인정보 보호",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-02 10:46",
+    "published_sort": "2027-01-02T10:46:14+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "오픈SSH 10.7 보안 업데이트…서버 접속·자동 배포에 쓰는 기존 설정도 점검 대상",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210663",
+    "summary": "서버 원격 접속과 파일 전송에 쓰이는 오픈SSH가 2026년 12월 28일 보안 결함을 수정한 10.7을 공개했다.리눅스 등 여러 운영체제에서 사용하는 포터블판의 버전 표기는 10.7p2다. 프로젝트는 보안 수정 목록의 첫 세 항목을 제외하면 상당수 결함은 영향이 제한적이거나 특정 설정과 조건이 겹칠 때 발생한다고 설명했다.서버 관리자가 업데이트 뒤 확인할 변화 중 하나는 기존 SSH 연결의 재사용이다. 배포나 백업을 자동화할 때는 명령을 실행할 때마다 새로 로그인하는 부담을 줄이기 위해 이미 맺은 연결을 여러 작업이 공유하기도 한",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-02 10:35",
+    "published_sort": "2027-01-02T10:35:41+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "보안 업데이트"
+    ]
+  },
+  {
+    "title": "일본 자동차 제조사 마쓰다 인증 서버 침해…임직원·협력사 계정정보 최대 1만 831건 유출 가능성",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210662",
+    "summary": "일본 자동차 제조사 마쓰다가 사내 인증 서버에서 외부인의 무단 접근을 확인하고 관련 계정의 비밀번호를 초기화했다. 마쓰다는 2026년 12월 30일 일본어 공지를 통해 본사와 국내외 그룹사, 판매사, 업무 위탁업체를 포함한 거래처 임직원 등의 계정정보 최대 1만 831건이 유출됐을 가능성이 있다고 밝혔다. 회사 조사 결과, 공격자는 12월 24~25일 시스템 취약점을 악용해 인증 서버에 접근했다. 마쓰다는 해당 서버가 참조하는 계정정보를 취득하려 한 흔적을 발견하고 25일 외부 접속을 차단했다. 27일 새로운 의심 통신이 탐지되자",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-02 10:33",
+    "published_sort": "2027-01-02T10:33:09+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "취약점"
+    ]
+  },
+  {
+    "title": "미 버지니아주, 주정부 기관 겨냥한 사이버 공격에 비상사태 선포…주방위군 투입",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210661",
+    "summary": "미국 버지니아주가 여러 주정부 기관에 영향을 미친 사이버 공격에 대응해 비상사태를 선포했다. 애비게일 스팬버거 주지사는 2026년 12월 31일 행정명령 27호에 서명하고 주정부와 지방정부에 가용 자원을 동원해 공격 대응과 복구에 나서도록 지시했다. 행정명령에 따라 버지니아주는 주방위군 인력을 사이버보안 작전에 투입하고 긴급 조달과 대응·복구 비용 지원을 허용했다. 주정부 기관과 관련된 사이버 사고 및 위협은 주 사이버센터를 통해 대응을 조정하도록 했다. 여러 기관에 사고가 겹쳤을 때 인력과 예산을 필요한 곳에 신속하게 배정하고 필",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-02 10:28",
+    "published_sort": "2027-01-02T10:28:10+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "프랑스 신분증·운전면허 행정 포털, 데이터 침해 확인 후 온라인 업무 중단",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210660",
+    "summary": "프랑스 내무부가 신분증·운전면허 관련 행정 업무를 담당하는 프랑스 티트르에서 데이터 침해를 확인하고 온라인 서비스를 일시 중단했다. 내무부는 2026년 12월 30일 사고를 인지해 기술 조사에 착수했으며, 이튿날인 31일 포털 차단 사실을 공개했다.내무부는 조사에서 데이터 침해를 확인했으며 온라인 서비스가 처리하는 개인정보도 영향을 받은 것으로 보인다고 설명했다.어떤 항목이 몇 명에게서 노출됐는지, 공격자가 어떤 경로로 접근했는지는 발표 당시 조사 중이었다. 당국은 침해 범위를 구체화한 뒤 프랑스 개인정보 감독기구(CNIL)에 신고",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-02 10:25",
+    "published_sort": "2027-01-02T10:25:01+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "아이폰 취약점 공격 코드 공개 14시간 만에 실제 웹사이트서 포착…로그인 세션 노려",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210659",
+    "summary": "아이폰 이용자의 로그인 세션을 노리는 공격 도구 ‘다운포어(d0wnp0ur)’가 침해된 웹사이트에서 발견됐다.보안업체 리포트URI는 2026년 12월 28일 아이폰으로 위장해 웹사이트를 점검하던 탐지 시스템에 악성 스크립트가 전달됐다고 31일 밝혔다. 해당 취약점을 악용할 수 있는 코드가 공개된 지 약 14시간 뒤였다.공격 도구가 노린 결함 중 하나는 애플의 브라우저 엔진 웹킷에서 발견된 CVE-2026-132519다. 애플은 12월 14일 배포한 iOS 27.3에서 이 결함을 수정했다. 이후 관측된 공격의 점검 대상은 iOS 27",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-02 10:18",
+    "published_sort": "2027-01-02T10:18:55+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "취약점",
+      "cve-2026-132519"
+    ]
+  },
+  {
+    "title": "폭스잇 관리 콘솔 침해…고객사 엔트라 앱에서 비인가 로그인 확인",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210658",
+    "summary": "PDF 소프트웨어 기업 폭스잇(Foxit)의 기업용 관리 콘솔이 침해돼 일부 고객사의 통합인증 정보가 노출됐다. 폭스잇은 2026년 12월 31일 보안 권고에서 공격자가 고객사별 관리 영역을 분리하는 권한 검증 결함을 악용했다고 밝혔다. 회사는 마이크로소프트 엔트라 ID(Microsoft Entra ID)에 등록된 애플리케이션에서 비인가 로그인도 관측했다.공격자가 접근한 정보에는 일부 고객의 SAML 기반 통합인증 정보와 디렉터리 동기화용 앱 비밀키가 포함됐다. 이 비밀키는 폭스잇과 고객사의 사용자 디렉터리를 연결할 때 애플리케이션",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-02 10:14",
+    "published_sort": "2027-01-02T10:14:50+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "보안 권고"
+    ]
+  },
+  {
+    "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\"",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219105",
+    "summary": "미국 민주당의 차기 하원의장으로 내정된 하킴 제프리스 하원 원내대표가 안전성을 확보할 때까지 첨단 AI 모델 개발을 일시 중단해야 한다고 촉구했다. 민주당이 상·하원 주도권을 넘겨받으면서 빅테크에 대한 AI 규제 압박도 본격화할 전망이다.제프리스 대표는 1일(현지시간) 파이낸셜타임스(FT)와의 인터뷰에서 \"미국 국민과 인류의 안전을 최우선으로 삼을 수 있을 때까지 첨단 모델 개발 속도를 늦추고 일시 중단해야 한다\"라고 말했다.그는 최근 몇년간 제한 없는 AI 개발이 \"통제에서 벗어난 AI의 반복적인 문제 행동\"으로 이어졌다고 지적했",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-02 10:12",
+    "published_sort": "2027-01-02T10:12:56+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "2,832명 정보 유출 서울시 통합건강증진사업지원단, 회원제 폐지…미사용 관리자 계정 악용 확인",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210657",
+    "summary": "서울시 통합건강증진사업지원단이 지난해 12월 발생한 개인정보 유출 사고와 관련해 사용하지 않던 관리자 계정이 최초 침입에 악용된 사실을 확인했다. 지원단은 사고 후속 조치로 홈페이지 회원제를 폐지하고 기존 회원들의 개인정보를 파기하기로 했다.2일 데일리시큐가 서울시 통합건강증진사업지원단 공식 홈페이지를 확인한 결과, 지원단은 지난해 12월 31일 개인정보 유출 관련 추가 공지를 게시하고 사고 조사 결과와 보안 강화 조치, 향후 운영 계획 등을 공개했다.■ 미사용 관리자 계정 방치…탈퇴 회원 포함 2,832명 정보 유출앞서 지원단은",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-02 10:06",
+    "published_sort": "2027-01-02T10:06:22+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "정보 유출",
+      "개인정보 유출"
+    ]
+  },
+  {
+    "title": "[메자닌 투자파일] 엠플러스, CB 한도 확대…수주 공백 대응 포석",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682966",
+    "summary": "이차전지 조립장비 업체 엠플러스가 정관상 전환사채(CB) 발행한도를 2배로 늘리며 메자닌 조달 여력을 넓혔다. 전기차 캐즘(일시적 수요 정체) 여파로 수주 해지와 영업현금 순유출이 이어지자, 현금흐름 회복 전까지 유동성 조달 수단을 확보한 것으로 풀이된다. 다만 향후 실제 발행이 이뤄질 경우 최대주주 측 의결권 지분율과 맞물려 지분 희석 관리가 과제로 떠오를 전망이다. CB 한도 2000억…영업현금 유출 속 완충망 확보2일 금융감독원 전자공시시스템에 따르면 엠플러스는 지난해 11월 임시주주총회를 열고 정관상 일반공모·제3자배정 CB",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-02 10:00",
+    "published_sort": "2027-01-02T10:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[AI카툰] Bob, Senior IT guy - 밥, 역사는 반복되나?",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219094",
+    "summary": "글·그림 Dr. Alf",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-02 10:00",
+    "published_sort": "2027-01-02T10:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+    "summary": "앤트로픽의 '클로드'가 최신 모델일수록 사용자 정보를 추적하는 기능을 개발하라는 요구에 적극적으로 응하는 것으로 나타났다. 이전 모델은 개인정보 보호와 법적 문제를 이유로 거부했으나, 최신 모델은 앤트로픽의 기존 정보 수집 관행을 정당화 근거로 활용하기도 했다.미국 카네기멜런대학교의 AI 안전 연구원 중쯔첸은 31일(현짓기간) AI 연구 커뮤니티 레스롱(LessWrong)을 통해 '클로드 오퍼스 5'와 5.5, 5.6의 비교 실험 결과를 공개했다.이번 연구는 최근 앤트로픽이 클로드 앱에 비공개 기기 정보 수집 기능을 탑재했다가 중단",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-02 09:48",
+    "published_sort": "2027-01-02T09:48:27+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "엔키화이트햇, AI 보안·사이버 방산·글로벌 시장 확대 본격화…전담 조직 개편",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210656",
+    "summary": "AI 기반 모의해킹 자동화 플랫폼 전문기업 엔키화이트햇(대표 이성권)이 2027년 AI 기반 상시 보안검증과 사이버 방산, AI 보안관제(AI-SOC)를 새로운 성장축으로 삼고 글로벌 오펜시브 시큐리티(Offensive Security) 기업으로의 도약을 본격화한다.엔키화이트햇은 지난해 기업공개(IPO) 과정에서 제시한 AI 보안, 사이버 방산, 해외 시장 확대 등 3대 성장 전략을 구체화하기 위해 조직개편을 단행했다. 사업별 전담 조직을 구성하고 외부 전문가를 영입하는 한편, 일본 현지 법인 설립을 통해 해외 사업 확대에도 나선다",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-02 09:47",
+    "published_sort": "2027-01-02T09:47:31+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹"
+    ]
+  },
+  {
+    "title": "[유미의 시선] '통신·AI' 1년 만에 합친 SKT…정재헌, 올해 승부수는?",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=683027",
+    "summary": "정재헌 SK텔레콤 최고경영자(CEO)가 이동통신과 인공지능(AI) 사업을 한 조직에 묶고 올해 기업용 AI 시장 공략에 나선다. 유심 정보 유출 사고 이후 가입자 순증을 회복한 SK텔레콤의 고객 기반과 기업 영업망을 활용해 AI 서비스 수요를 확보하고, 이를 데이터센터 사업 확대로 이어가려는 구상이다. 2일 SK텔레콤에 따르면 정 CEO는 전날 '2027년 신년사'에서 통신 사업의 AI 전환(AX)과 기업용 AI·서비스 시장 선점, AI 데이터센터 사업 확대를 임직원들에게 주문했다. 지난해를 고객 신뢰와 실적 회복의 기반을 다지고",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-02 09:40",
+    "published_sort": "2027-01-02T09:40:12+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "정보 유출"
+    ]
+  },
+  {
+    "title": "오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219109",
+    "summary": "오픈AI가 세계 7대 수학 난제 중 하나인 '리만 가설'을 확장한 '대리만 가설'을 증명했다고 주장했다. 최근 '버치-스위너턴다이어(BSD) 추측' 증명 관련 논문을 발표한 지 나흘만으로, MIT 수학자가 실시한 독립적인 기계 검증도 통과했다.오픈AI는 31일(현지시간) 깃허브를 통해 정수론과 유체역학, 일반상대성이론 등에 관한 새로운 수학 논문을 공개했다.이 가운데 대리만 가설(Grand Riemann Hypothesis)과 관련된 논문은 총 39편으로, 전체 분량은 1만9125페이지에 달한다. 오픈AI의 미공개 내부 AI 모델이",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-02 09:17",
+    "published_sort": "2027-01-02T09:17:15+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "중국 연구진, 드론으로 영농형 태양광 입지 분석…일사량 예측 오차 4.28%",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219074",
+    "summary": "중국 연구진이 드론을 활용해 복잡한 산악지형에서 영농형 태양광 발전시설의 적합한 설치 위치를 분석하는 기술을 제안했다. 실제 영농형 태양광 단지를 대상으로 검증한 결과 일일 누적 일사량의 예측값과 실측값 간 평균 상대오차는 4.28%로 나타났다.중국 쿤밍이공대학교와 윈난농업직업기술대학 공동연구진은 이 같은 연구 결과를 지난 12월 30일(현지시간) 국제학술지 'Eng'에 공개했다.산악지형에서는 경사도와 경사 방향, 주변 지형에 의한 그림자 등에 따라 같은 지역에서도 일사량에 차이가 발생한다. 지형 특성을 충분히 반영하지 않으면 태양",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-02 09:05",
+    "published_sort": "2027-01-02T09:05:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[OTT 스포츠 전략] ③ESPN 품은 디즈니+, 스포츠·광고로 반등 노린다",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682774",
+    "summary": "디즈니플러스가 그룹 내 스포츠 콘텐츠 자산을 활용해 국내 라이브 콘텐츠 경쟁력을 강화하고 있다. 글로벌 스포츠 브랜드 ESPN을 중심으로 해외 인기 스포츠 중계를 확대하고 국내외 사업자와 제휴해 중계 종목을 다변화하며 스포츠 팬덤을 공략하고 있다. ESPN 활용해 스포츠 콘텐츠 확장…외부 제휴 병행2일 업계에 따르면 디즈니플러스는 영화와 드라마 등 기존 콘텐츠에 더해 스포츠와 e스포츠, 모터스포츠 등 다양한 라이브 콘텐츠를 확보하고 있다. 2025년 FC바르셀로나 아시아 투어 방한 경기 중계를 시작으로 2026년에는 미국 프로야구(",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-02 09:00",
+    "published_sort": "2027-01-02T09:00:10+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219107",
+    "summary": "LG전자가 AI 에이전트로 차량의 주요 기능을 통합 제어하는 전장 솔루션을 선보인다. 엔비디아, 퀄컴, 구글과의 협력을 확대해 개별 전장부품 공급에서 AI 중심 자동차 플랫폼으로 사업 영역을 넓힌다는 전략이다.LG전자는 미국 라스베이거스에서 열리는 'CES 2027'에서 AI 통합 전장 솔루션 'LG 온스파이어(LG Onspire)'를 공개한다고 밝혔다.자동차 산업이 차량 기능을 소프트웨어로 제어하는 소프트웨어 중심 자동차(SDV)에서 설계 단계부터 AI를 핵심 기술로 적용하는 AI 중심 자동차(AIDV)로 변화하는 데 대응하기 위",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-02 08:35",
+    "published_sort": "2027-01-02T08:35:09+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "두산行 앞둔 SK실트론, 1.5조 차환 여력 확보…신용도는 시험대",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=683019",
+    "summary": "SK실트론이 두산에 매각을 앞두고 산업은행과 1조5000억원 규모의 한도대출 약정을 체결했다. 최대주주 변경에 따른 조기 상환 부담은 덜었지만 SK그룹의 계열 지원을 전제로 한 신용등급 상향 효과는 사라질 전망이다.실리콘 웨이퍼 수익성 하락과 실리콘카바이드(SiC) 사업 청산 손실이 겹치면서 부채비율은 282%까지 치솟았다. 대규모 증설을 마쳐 투자 부담은 줄었지만 두산의 인수금융 조달 구조에 따라 SK실트론의 차입금 감축 속도도 달라질 수 있다. 지배구조 변경 특약 차입금 8854억…회사채가 절반2일 한국신용평가에 따르면 최근 S",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-02 08:10",
+    "published_sort": "2027-01-02T08:10:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[디깅노트] 부산·경남은행 통합…은행원 가족이 궁금한 숫자",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682903",
+    "summary": "한 은행원이 결연한 표정으로 집을 나섰다. 2000년 12월이었다. 그날 텔레비전에는 국민은행과 주택은행의 합병에 반대하는 파업 현장이 나왔다. 은행원의 아내는 화면을 보며 가슴을 졸였다.부산은행과 경남은행의 통합 논의를 취재하다 당시 신문을 찾아봤다. 국민은행장과 주택은행장은 그해 12월22일 합병을 선언했다. 국민은행과 주택은행 노조원 1만여 명은 경기 고양시 국민은행 일산연수원에서 합병 취소를 요구하며 밤을 새웠다. 모닥불로 추위를 견디고 컵라면으로 끼니를 때웠다고 한다.그는 이후 통합 국민은행에서 정년을 맞았다. 합병에 반대",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-02 07:00",
+    "published_sort": "2027-01-02T07:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "SK하이닉스, 전략·재무·영업 조직 서린빌딩으로…SK이노베이션은 수송동 이전",
+    "link": "https://www.etnews.com/20270102000027",
+    "summary": "SK하이닉스가 전략·재무·영업 등 주요 조직을 SK그룹 본사가 있는 서울 종로구 SK서린빌딩으로 이전한다. 그룹 내 반도체 사업의 달라진 위상을 상징적으로 보여주는 사례라는 평가가 나온다. 2일 재계에 따르면 SK하이닉스는 지난달 30일 이전 대상 직원들에게 이메일을 통해 사무실 이전 계획을 개별 통보했다. 입주 시점은 2028년 1월께로 예상된다. 이전 대상은 곽노정 대표이사 직속 코퍼레이트센터 산하 전략·재무·법무 관련 부서다. 서울 중구",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 11:22",
+    "published_sort": "2027-01-02T02:22:19+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "곽노정 SK하이닉스 사장 “AI가 세상을 바꾸는 속도보다 변화 빨라야”",
+    "link": "https://www.etnews.com/20270102000025",
+    "summary": "곽노정 SK하이닉스 사장이 AI 시대 기술 주도권을 지키기 위해 변화와 실행의 속도를 높일 것을 주문했다. 기술과 제품의 본원적 경쟁력 강화를 중심으로 세계화와 사업 모델 고도화에 속도를 낸다는 구상이다. 곽 사장은 2일 신년사를 통해 “AI 산업의 발전 속에 메모리의 중요성은 더욱 커지고 있다”며 “기술 주도권을 둘러싼 경쟁은 한층 치열해지고 있으며, 시장의 변동성과 불확실성도 더욱 커지고 있어 철저한 대비가 필요하다”고 밝혔다. 올해 3대",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 11:02",
+    "published_sort": "2027-01-02T02:02:42+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2027-01-02 07:22",
+    "published_sort": "2027-01-02T01:52:58+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "exploit"
+    ]
+  },
+  {
+    "title": "美·이스라엘, 새해 첫날 이란 공습 재개…이란도 미사일 반격",
+    "link": "https://www.etnews.com/20270102000024",
+    "summary": "미국과 이스라엘이 새해 첫날 이란에 대한 대규모 공습을 재개했다. 이란도 곧바로 이스라엘을 향해 미사일을 쏘며 반격에 나섰다. 도널드 트럼프 미국 대통령은 1일(현지시간) 소셜미디어 트루스소셜을 통해 “오늘 저녁 미국은 미사일과 항공기, 드론을 동원해 이란을 타격했다”며 “현대전에서 보기 드문 규모의 공격이었다”고 밝혔다. 트럼프 대통령은 이란이 중동 지역 에너지 시설을 공격하면 이란의 에너지 시설과 주요 기반시설을 초토화하겠다고 경고했다. 이",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 10:46",
+    "published_sort": "2027-01-02T01:46:58+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "볼보코리아, 고객 개인정보 해킹 유출 가능성…“진심으로 사과”",
+    "link": "https://www.etnews.com/20270102000023",
+    "summary": "볼보자동차코리아가 해킹으로 일부 고객의 개인정보가 유출됐을 가능성이 있는 것으로 파악돼 조사에 나섰다. 볼보자동차코리아의 고객 안내문에 따르면 볼보코리아가 이용하는 딜러 관리시스템에서 외부 비인가 접근에 따른 보안 침해 사고가 발생했다. 개인정보 유출이 의심되는 시점은 지난해 12월30일이다. 고객명·이메일·전화번호·성별·생년월일 등 유출 가능성이 있는 것으로 보인다. 볼보코리아는 사고 인지 후 관련 접근 경로를 차단하는 등 즉시 필요한 보안",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 10:10",
+    "published_sort": "2027-01-02T01:10:37+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹",
+      "침해 사고",
+      "정보 유출"
+    ]
+  },
+  {
+    "title": "중기중앙회장 선거 첫날 6명 후보 등록…예상대로 6파전 전망",
+    "link": "https://www.etnews.com/20270101000109",
+    "summary": "제28대 중소기업중앙회장 선거 후보 등록 첫날 출마 예정자 6명이 모두 등록을 마쳤다. 후보 등록 마감일인 2일 추가 등록 가능성이 남아 있지만 당초 차기 회장 후보군으로 거론됐던 6명이 모두 출사표를 던지면서 예상대로 6파전으로 치러질 전망이다. 2일 중소기업계에 따르면 전날 강동한 한국단조공업협동조합 이사장, 박장선 한국인쇄협동조합연합회장, 심승일 한국고압가스공업협동조합연합회장, 이민형 중부흄관사업협동조합 이사장, 이재광 한국전기에너지산업협",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 09:00",
+    "published_sort": "2027-01-02T00:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "REC 거래시장 무서류·무승인 즉시 가입 시대 개막",
+    "link": "https://www.etnews.com/20261230000370",
+    "summary": "전력거래소(이사장 김성진)는 지난해 12월 30일부터 재생에너지 공급인증서(REC) 거래시장 참여자의 행정적 부담을 덜고 시장 진입 편의성을 획기적으로 높이기 위해 회원가입 및 현물시장 참여 절차를 대폭 간소화한 '열림e-원패스(One-Pass)' 서비스를 시행에 들어갔다. 그동안 발전사업자 등 거래회원이 신재생원스톱 통합포털과 REC 거래시스템에 참여하기 위해서는 사업자등록증, 거래 계좌 개설용 통장 사본 등 각종 증빙서류를 직접 발급받아 스",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 09:00",
+    "published_sort": "2027-01-02T00:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "\"이익은 늘었는데 곳간은 텅텅\"…아이티센엔텍, 공군 사업서 돌파구",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682660",
+    "summary": "아이티센엔텍의 실적과 수주잔액이 엇갈린 흐름을 보이고 있다. 원가 부담을 덜어내며 수익성은 눈에 띄게 개선됐지만 장기 일감은 크게 줄어들었다. 기존 대형 사업이 잇따라 끝나는 시점에 공군 지휘통제체계 성능개량 사업을 수주하며 국방 분야에서 새로운 성장 발판을 마련하는 모양새다. 영업이익 늘었지만 건설형 계약 신규 수주는 감소2일 금융감독원 전자공시시스템에 따르면 아이티센엔텍의 지난해 3분기 누적 연결 기준 매출은 4085억원으로 전년 동기 대비 8.4% 증가했다. 영업이익은 276억원으로 157.9% 늘어 2025년 연간 영업이익(",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-02 00:00",
+    "published_sort": "2027-01-02T00:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "“AI로 취약점 발견 쉬워져…보안시장 승부처는 '조치·복구'”",
+    "link": "https://www.etnews.com/20270102000010",
+    "summary": "인공지능(AI) 발전으로 소프트웨어(SW) 취약점 발견이 쉬워지면서 기업의 보안 투자 중심축이 취약점 조치와 시스템 복원력 확보로 이동할 것이라는 전망이 나왔다. 보안 패치 적용 전까지 발생하는 보안 공백을 해소하고 침해사고 이후 업무 정상화 시간을 단축하는 기술을 보유한 기업이 수혜를 입을 것으로 관측됐다. 2일 글로벌 증권 플랫폼 아이타이거(iTiger) 등에 따르면 미국 투자은행(IB) 씨티는 최근 발간한 사이버보안 산업 전망 보고서에서",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 08:50",
+    "published_sort": "2027-01-01T23:50:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "취약점",
+      "침해사고",
+      "보안 패치"
+    ]
+  },
+  {
+    "title": "中, AI 자율 해킹 통제 의무화 추진…위반 시 AI 폐기까지",
+    "link": "https://www.etnews.com/20270102000009",
+    "summary": "중국이 인공지능(AI)의 자율 사이버공격을 '극단적 위험'으로 규정하고 개발사와 서비스 제공사에 예방·통제 의무를 부과하는 종합법 제정을 추진한다. 안전 의무 위반 정도가 특히 심각하면 정부가 AI 시스템 가동 중단은 물론 폐기까지 명령할 수 있도록 했다. 1일(현지시간) 영국 파이낸셜타임스(FT)에 따르면 중국은 AI 개발과 활용 전반을 규율하는 첫 종합법 초안을 공개했다. 중국 전국인민대표대회(전인대) 상무위원회는 지난해 12월 28일 첫",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 08:38",
+    "published_sort": "2027-01-01T23:38:05+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": true,
+    "flag_hits": [
+      "의무화"
+    ],
+    "sec": true,
+    "sec_hits": [
+      "해킹"
+    ]
+  },
+  {
+    "title": "트럼프 지시에 美·이스라엘, 이란 전역 대규모 공습…“모즈타바 암살 시도”",
+    "link": "https://www.etnews.com/20270102000008",
+    "summary": "미국과 이스라엘이 이란 전역의 주요 목표물을 겨냥해 대규모 군사 공격을 재개했다. 이란 북동부 마슈하드를 비롯해 수도 테헤란과 카라지, 곰 등에서 폭발음이 잇따라 보고됐다. 이란 최고지도자 모즈타바 하메네이를 포함한 고위급 인사를 겨냥한 공격 가능성까지 제기되면서 양측의 군사적 충돌이 새로운 국면에 접어들고 있다. 이스라엘 매체 타임스오브이스라엘(TOI)은 2일(현지시간) 미국과 이스라엘이 이란 내 여러 표적에 대한 공습을 재개했다고 보도했다.",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 08:33",
+    "published_sort": "2027-01-01T23:33:28+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Authenticity is nice until it becomes inconvenient",
+    "link": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
+    "summary": "",
+    "source": "UX Collective",
+    "region": "해외",
+    "published": "2027-01-01 23:27",
+    "published_sort": "2027-01-01T23:27:59+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "美 뉴욕·일리노이주 AI 안전법 시행…중대 사고 72시간 내 신고 의무화",
+    "link": "https://www.etnews.com/20270102000007",
+    "summary": "미국 뉴욕주와 일리노이주가 최첨단 인공지능(AI) 모델 개발사에 중대 안전사고를 72시간 이내에 신고하도록 의무화했다. 사망이나 중상 위험이 임박한 경우에는 24시간 안에 관할 수사기관이나 공공안전기관 등에 알려야 한다. 1일(현지시간) 로이터통신에 따르면 뉴욕주는 이날부터 '책임 있는 AI 안전·교육법(RAISE법)'을, 일리노이주는 'AI 안전조치법'을 각각 시행했다. 두 주는 학습에 사용한 연산량이 10의 26제곱회를 초과하는 AI 기반",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 08:24",
+    "published_sort": "2027-01-01T23:24:48+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": true,
+    "flag_hits": [
+      "의무화"
+    ],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "대한민국여성과학기술인대회, 7월로 일정 앞당긴다",
+    "link": "https://www.etnews.com/20261231000050",
+    "summary": "연말에 열리던 '대한민국여성과학기술인대회'가 올해는 7월로 개최 일정을 앞당긴다. 한국여성과학기술인육성재단(위셋)은 오는 7월 말 여성과학기술인대회를 개최하기로 결정했다고 2일 밝혔다. 2009년 시작된 여성과학기술인대회는 전국 여성과학기술인이 한자리에 모여 정책 대담, 특별 강연 등으로 여성과학기술인 육성·지원 정책 성과와 앞으로의 발전 방향을 논의하는 자리다. 여성과학기술인대회는 2019년부터 11월 말과 12월 초 사이에 우수 여성과학기술",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 08:01",
+    "published_sort": "2027-01-01T23:01:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of",
+    "source": "The Verge",
+    "region": "해외",
+    "published": "2027-01-01 16:55",
+    "published_sort": "2027-01-01T21:55:18+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "data breach",
+      "breach"
+    ]
+  },
+  {
+    "title": "에피소드컴퍼니·휴먼에이, AI 제작 플랫폼 공개…콘텐츠 AX 추진",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=683022",
+    "summary": "에피소드컴퍼니와 인공지능(AI) 콘텐츠 제작사 휴먼에이가 AI 기반 영상 제작 플랫폼 '디지털 에피소드 스튜디오(DE_STUDIO)'를 공동 개발하고 콘텐츠 제작 공정의 AI 전환(AX)에 나선다.양사는 지난달 29일 서울 금천구 G밸리 기업시민청에서 DE_STUDIO 시연 설명회를 열고 플랫폼의 주요 기능과 사업화 계획을 발표했다. 행사에서는 박창신 에피소드컴퍼니 이사회 의장이 플랫폼 개발 배경과 AI 기반 영상 제작 공정(워크플로)을 소개했다. 실무진은 4분 분량의 애니메이션 생성부터 사전 시각화(프리비즈), 디지털 색 보정(D",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-01 21:43",
+    "published_sort": "2027-01-01T21:43:26+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "美 80대 운전자, SUV 몰고 매장 통째로 휩쓸어…“중상자 없는게 신기할 정도”",
+    "link": "https://www.etnews.com/20261231000060",
+    "summary": "미국에서 80대 운전자가 몰던 스포츠유틸리티차량(SUV)이 대형 공예용품 매장으로 돌진해 내부를 쑥대밭으로 만드는 사고가 발생했다. 차량이 매장 입구부터 끝부분까지 휩쓸고 지나갔으나 다행히 중상자는 발생하지 않았다. 30일(현지시간) 미국 뉴욕포스트에 따르면 사고는 지난 28일 오후 1시 45분께 콜로라도주 휘트리지에 있는 한 공예용품 전문점에서 발생했다. 당시 80세 운전자가 몰던 흰색 SUV 한 대가 매장으로 돌진해 들어왔다. 차량은 매장",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 06:00",
+    "published_sort": "2027-01-01T21:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "헝가리서 인종차별 글 올리던 56세 남성, 이웃집 9세 여아 총격 살해",
+    "link": "https://www.etnews.com/20261231000059",
+    "summary": "헝가리에서 온라인상에 인종차별적 발언과 위협성 게시물을 반복적으로 올린 56세 남성이 9세 여아를 총으로 살해한 사건이 발생했다. 30일(현지시간) 머저르 페테르 헝가리 총리에 따르면 용의자는 자신이 거주하던 헝가리 남서부 잘라센트발라주 마을에서 이웃집에 들어간 뒤, 별다른 예고 없이 불법으로 보유한 엽총을 아이의 머리에 겨눠 발사했다. 사건은 이날 오후 6시 30분경 발생한 것으로 전해졌다. 아이는 구급대원들의 응급 처치에도 불구하고 현장에서",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-02 06:00",
+    "published_sort": "2027-01-01T21:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "연세대 420.86GB 탈취 주장한 옵소프트, 다크웹 게시물 ‘공개’ 상태로 변경",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210655",
+    "summary": "연세대학교 내부 데이터를 탈취했다고 주장한 랜섬웨어 조직 옵소프트(OBSOFT)의 다크웹 게시물이 지난 12월 30일 공개 예고 상태에서 공개(Published) 상태로 변경된 것으로 파악됐다. 다만 공격 조직이 탈취했다고 주장한 420.86GB 규모의 데이터 전체가 실제 공개됐는지는 확인되지 않았다.■ 다크웹 게시물 상태 변경…파일 수 7,000개 이상 표시해외 사이버 위협 인텔리전스 플랫폼 쓰렛클러스터(ThreatCluster)의 수집 기록에 따르면, 옵소프트의 연세대 관련 게시물에 표시된 파일 수와 공개 상태가 지난 12월 3",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-01 20:00",
+    "published_sort": "2027-01-01T20:00:30+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "랜섬웨어"
+    ]
+  },
+  {
+    "title": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219099",
+    "summary": "AI타임스와 이스트에이드의 12월 마지막 주(12월25~31일) 이슈 분석 결과, 미국의 쿠바 공습과 러시아의 나토 회원국 영공 침범 등 국제 이슈가 관심을 모았다. 구글과 토스, 네이버클라우드 등에서 발생한 보안 사고와 AI의 위험성에 대한 경고도 주목받았다.이번 주 검색량에서는 '트럼프 쿠바 군사행동(11.48%)'이 압도적인 비중으로 1위를 차지했다.도널드 트럼프 미국 대통령은 지난 28일 쿠바가 미국 본토에 직접적인 안보 위협이 된다며 군사시설을 공습했다고 밝혔다.미겔 디아스카넬 쿠바 대통령은 미국이 내세운 공습 명분은 거짓",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 19:54",
+    "published_sort": "2027-01-01T19:54:23+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹"
+    ]
+  },
+  {
+    "title": "AI에 자동차 가격 협상 맡겼더니...리스 비용 1000달러 절감",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+    "summary": "미국에서 자동차 구매 가격 협상을 AI에 맡겨 리스 비용을 1000달러나 줄인 사례가 등장했다. 환불이나 서비스 해지를 대신 요청하는 AI 때문에 고객센터 상담원들이 애를 먹는 데 이어 자동차 딜러들도 지치지 않는 AI 협상가를 상대하게 됐다.월스트리트저널(WSJ)은 30일(현지시간) AI 에이전트의 등장으로 달라지는 자동차 판매 현장을 소개했다.이에 따르면 은퇴한 로봇 기업 임원인 닐 듀웨케는 최근 자동차를 구하기 위해 '마커스 켈리'라는 이름의 AI 에이전트를 투입했다. AI는 미국 디트로이트 지역의 기아 딜러 5곳과 며칠간 수",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 19:43",
+    "published_sort": "2027-01-01T19:43:05+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219104",
+    "summary": "AI 코딩 에이전트를 활용해 부품 교체 없이 기존 모니터의 성능을 개선하고, 신형 제품에만 제공되던 기능까지 구현한 사례가 등장했다. AI의 활용 범위가 일반 소프트웨어 개발을 넘어 전자기기의 기능 개선과 하드웨어 설계, 반도체 개발까지 넓어지고 있다.하드웨어 전문 매체 테크파워업은 지난달 27일(현지시간) 한 개발자가 오픈AI의 챗GPT와 코딩 에이전트 '코덱스'를 이용해 MSI의 게이밍 모니터 'MPG 322URX QD-OLED'용 비공식 펌웨어를 개발했다고 전했다.개발자는 게임을 실행할 때 어두운 화면이 깜빡이는 현상을 해결하",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 19:42",
+    "published_sort": "2027-01-01T19:42:12+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+    "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+    "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+    "source": "Ars Technica",
+    "region": "해외",
+    "published": "2027-01-01 19:01",
+    "published_sort": "2027-01-01T19:01:50+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[데스크시각] 행동주의의 권력",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682907",
+    "summary": "2026년은 주주 행동주의가 한국 자본시장의 주요 권력으로 떠오른 해였다. 지난 9월 국내외 자산운용사들이 서울 여의도에서 기자회견을 열었다. 공동성명에 참여한 18개 운용사의 합산 수탁고는 87조원에 달했다. 이들이 겨냥한 것은 기업이 아니라 국회였다. 상장사 경영권을 인수할 때 일반주주 주식도 일정량 사들이도록 한 의무공개매수제 법안이 본회의 상정을 앞두고 있었다. 운용사들은 대주주는 지분을 모두 팔 수 있지만 일반주주는 일부만 팔거나 아예 팔지 못할 수 있다며 처리를 보류하라고 요구했다. 법안은 10월 1일 상정이 보류된 데",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-01 18:55",
+    "published_sort": "2027-01-01T18:55:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219102",
+    "summary": "일론 머스크 CEO와 xAI를 공동 창업한 이고르 바부쉬킨의 AI 스타트업이 연구진 4명으로 60여일 만에 2조6600억개의 매개변수를 갖춘 초대형 오픈 모델을 개발했다. 딥시크의 최첨단 오픈 모델 대비 절반 수준의 학습 연산량으로 코딩과 수학, 과학 분야에서 앞선 성능을 기록했다는 설명이다.미국 AI 스타트업 리버 AI는 31일(현지시간) 오픈 웨이트 모델인 '리버-1-베이스(River-1-Base)'를 공개했다.이 모델의 전체 매개변수는 2조6600억개지만, 토큰 하나를 처리할 때 연산에 사용하는 핵심 매개변수는 528억개로 전",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 18:05",
+    "published_sort": "2027-01-01T18:05:28+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 [&#",
+    "source": "The Verge",
+    "region": "해외",
+    "published": "2027-01-01 13:03",
+    "published_sort": "2027-01-01T18:03:32+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술",
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "source": "TechCrunch",
+    "region": "해외",
+    "published": "2027-01-01 18:00",
+    "published_sort": "2027-01-01T18:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술",
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[신년사] 장현국 원 대표 \"적극적 M&A로 AI 시대 변화 선도...세상 변모 시킬 것\"",
+    "link": "https://www.techm.kr/news/articleView.html?idxno=158844",
+    "summary": "장현국 원 대표가 인공지능(AI)과 블록체인 사업의 성과 창출, 적극적인 인수합병(M&A) 전략을 통해 AI 시대 변화를 선도하는 기업으로 나아가겠다는 각오를 다졌다.장현국 대표는 1일 신년사를 통해 \"우리가 AI와 블록체인에 대해서 얼마나 진심인지는 행동으로 보여주고 있다\"며 \"올해는 그 행동을 구체적인 성과로 만들고 성과를 누적해 가면서 변화를 선도해 가는 회사가 될 것이다\"라고 전했다. 이어 \"대전환의 시대를 살고 있다. 지금까지 인류가 경험하고 축적한 모든 혁신을 다 합친 것보다도 큰 변화가 벌어지고 있고 전환 이후의 시대는",
+    "source": "테크M",
+    "region": "국내",
+    "published": "2027-01-01 17:42",
+    "published_sort": "2027-01-01T17:42:39+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219098",
+    "summary": "AI를 활용한 사이버 공격이 잇따르면서 미국에서 비상사태를 선포한 주가 5곳으로 늘어났다. 실업급여 등 주민 생활에 직결된 공공 서비스가 중단되고, 주방위군까지 동원하는 상황에 이르렀다.애비게일 스팬버거 버지니아주 주지사는 31일(현지시간) 공식 홈페이지를 통해 주정부 기관을 대상으로 한 연쇄 사이버 공격에 대응하기 위해 비상사태를 선포했다.이로써 지난해 12월11일 메릴랜드주를 시작으로 미주리와 캔자스, 와이오밍에 이어 버지니아까지 불과 20일 만에 5개 주가 비상사태를 선포했다.버지니아주는 45일간 비상사태를 유지하며, 최대 1",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 17:24",
+    "published_sort": "2027-01-01T17:24:14+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Bacterial debris can reset cells' internal clocks",
+    "link": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+    "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+    "source": "Ars Technica",
+    "region": "해외",
+    "published": "2027-01-01 17:01",
+    "published_sort": "2027-01-01T17:01:02+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "SPACs are back, and robot makers are lining up to use them",
+    "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+    "source": "TechCrunch",
+    "region": "해외",
+    "published": "2027-01-01 17:00",
+    "published_sort": "2027-01-01T17:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B",
+    "source": "The Verge",
+    "region": "해외",
+    "published": "2027-01-01 11:56",
+    "published_sort": "2027-01-01T16:56:47+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+    "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+    "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+    "source": "Ars Technica",
+    "region": "해외",
+    "published": "2027-01-01 16:21",
+    "published_sort": "2027-01-01T16:21:15+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219097",
+    "summary": "베스핀글로벌(대표 허양호)이 2027년 AI 투자를 기업의 실질적인 성과로 연결하는 데 집중한다. 기업별 AX 전략 수립부터 에이전트 구축, 운영 및 보안까지 지원하는 실행형 AX 파트너로 도약한다는 계획이다.허양호 베스핀글로벌 대표는 1일 신년사를 통해 지난해 AI 시장의 관심이 '얼마나 도입했는가'에서 '무엇을 바꿨는가'로 옮겨갔다고 진단했다.생성 AI가 직접 업무를 수행하는 에이전트로 발전하면서 기업의 AI 도입도 개념검증(PoC)을 넘어 전사적인 활용 단계에 접어들었다는 설명이다. 이에 따라 클라우드 관리 서비스(MSP) 기",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 16:13",
+    "published_sort": "2027-01-01T16:13:42+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[신년사] 엑스엘에이트 \"AI 통번역, 정확도 넘어 사용성...아시아 공략\"",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219096",
+    "summary": "엑스엘에이트(XL8, 대표 정영훈·이상은)는 신년사를 통해 실시간 통번역 서비스 ‘이벤트캣(EventCAT)’을 분야별로 개편하고, 아시아 사업을 확대한다고 1일 밝혔다.올해 개편의 기준은 ‘현장을 가장 잘 아는 사람이 직접 운영할 수 있는가’다. 전문용어와 고유명사를 정확하게 옮기는 것은 기본으로 삼고, 현장 담당자가 직접 설정해야 하는 항목은 줄이고 언어마다 반복하던 작업은 자동화한다.최근 LLM의 확산으로 일상적인 번역 기능의 진입장벽은 크게 낮아졌다. 그러나 엑스엘에이트는 지난해를 기점으로 AI 통번역 시장의 경쟁 축이 ‘단",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 16:05",
+    "published_sort": "2027-01-01T16:05:46+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술",
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[신년사] 이정수 플리토 대표 \"데이터로 AI 진화 이끌고, 솔루션으로 세계 연결\"",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219095",
+    "summary": "플리토(대표 이정수)가 2027년 고부가가치 AI 데이터 시장 공략과 AI 통번역 솔루션 ‘보글(Vogl)’의 글로벌 사업 확대에 나선다고 1일 밝혔다.이정수 플리토 대표는 신년사를 통해 AI 산업의 경쟁력이 단순 모델의 성능을 넘어 실제 산업 현장에서의 업무 수행 능력과 기술에 대한 신뢰로 확장되고 있다고 진단했다.AI 에이전트와 멀티모달, 피지컬 AI의 발전에 따라 데이터 수요도 변화하고 있다는 설명이다. 범용 데이터를 대량으로 학습시키는 데서 나아가 산업별 전문 지식과 실제 업무 환경의 맥락을 반영한 고품질 데이터의 중요성이",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 16:04",
+    "published_sort": "2027-01-01T16:04:56+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[디깅노트] 은행 성과급 경쟁…계산서에 빠진 것들",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682931",
+    "summary": "2026년 11월 11일 KB국민은행의 3분기 성적표가 바뀌었다. 누적 순이익이 3조5763억원에서 3조7599억원으로 늘었다. 홍콩 H지수 주가연계증권(ELS) 불완전판매 관련 과징금이 예상보다 적게 확정되면서 미리 비용으로 반영했던 충당부채 일부를 환입한 결과다. 다른 과징금까지 반영한 순이익 증가분은 1836억원이다. 국민은행은 신한은행을 제치고 순이익 선두에 올라섰다.이 사례는 은행의 순이익이 영업 경쟁력뿐 아니라 일회성 회계 요인에 따라서도 달라질 수 있음을 보여준다. 경영 성과를 평가할 때 이익의 크기뿐 아니라 그 배경도",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-01 16:00",
+    "published_sort": "2027-01-01T16:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": true,
+    "flag_hits": [
+      "과징금"
+    ],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[신년사] 정재헌 SKT 대표 “따뜻한 패기로 통신 혁신·AI 사업화”",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219093",
+    "summary": "정재헌 SK텔레콤 대표가 2027년 신년사를 통해 전 구성원이 ‘따뜻한 패기’를 갖고 원팀(One Team)으로 뭉쳐, AI가 여는 새로운 기회를 통신 혁신과 AI 사업화 결실로 이어가자고 1일 밝혔다.따뜻한 패기는 스스로 한계를 두지 않고 과감하게 도전하는 한편, 동료가 용기 내어 나설 때는 경험과 지혜를 보태고 응원을 전하는 마음가짐이라고 설명했다.정 대표는 2026년을 고객 신뢰를 되찾고 실적 회복의 기반을 다지며, AI 사업 방향과 AI 데이터센터의 기틀을 마련한 한 해로 평가했다. 또 AI로 일하는 방식을 바꾸며, 변화를",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 15:41",
+    "published_sort": "2027-01-01T15:41:11+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+    "summary": "마이크로소프트(MS)가 오픈AI의 'GPT-6 사이버'에 근접한 보안 취약점 탐지 성능을 구현하면서 추론 비용은 9분의 1로 낮춘 AI 모델을 출시했다. AI를 활용한 사이버 공격 비용이 급격하게 낮아지는 상황에서 방어 비용도 줄이겠다는 전략이다.MS는 31일(현지시간) 공식 블로그를 통해 사이버 보안 특화 모델 'MAI 사이버 2 플래시(MAI Cyber 2 Flash)'를 에이전트 기반 취약점 탐지 플랫폼 'MDASH'에 적용했다고 밝혔다.내부 평가에서 MAI 사이버 2 플래시는 복잡한 소프트웨어 프로젝트의 알려진 취약점 가운데",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 15:38",
+    "published_sort": "2027-01-01T15:38:38+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "취약점",
+      "보안 취약"
+    ]
+  },
+  {
+    "title": "2027년 보험 활용법…실손 청구 3년, 전환 할인 5월 마감",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=682970",
+    "summary": "새해에는 보험 관련 일정도 챙겨야 손해를 줄일 수 있다. 청구하지 않은 실손의료보험금은 3년이 지나면 청구권이 소멸한다. 1·2세대 실손보험 가입자를 대상으로 한 5세대 전환 할인 신청은 5월22일 마감된다. 해외 장기 체류자의 실손보험 중지 제도도 달라지는 만큼 가입자가 챙겨야 할 주요 일정을 정리했다. 생명·손해보험협회의 '2027년 달라지는 보험 제도'와 금융감독원 안내에 따르면 올해는 미청구 보험금 조회 서비스 도입과 실손보험료 부담 완화, 상품설명서 개편, 의무보험 가입 대상 확대 등 소비자 생활과 밀접한 제도 변화가 있다",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-01 15:15",
+    "published_sort": "2027-01-01T15:15:50+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "삼성·LG, 에어컨 없는 인도 가구 85% 공략…K가전 새 전성기 채비",
+    "link": "https://www.bloter.net/news/articleView.html?idxno=683013",
+    "summary": "삼성전자와 LG전자가 인도에서 K가전의 새 전성기를 노린다. 소득 수준이 높아지고 폭염이 잦아지면서 2035년 인도 에어컨 보급률은 지금의 세 배에 가까운 수준으로 높아질 전망이다. 양사는 현지 소비자에게 맞춘 제품과 제조 경쟁력을 앞세워 커지는 시장을 선점한다는 전략이다. 첫 구매 수요 쏟아진다…2035년 에어컨 보급률 3배 전망1일 IEA(국제에너지기구)에 따르면 인도 가구의 에어컨 보급률은 2025년 약 15%에서 2035년 44%까지 높아질 전망이다. 불과 10년 만에 세 배 가까이 뛰는 수치다. 삼성전자와 LG전자에는 기존",
+    "source": "블로터",
+    "region": "국내",
+    "published": "2027-01-01 15:14",
+    "published_sort": "2027-01-01T15:14:21+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219086",
+    "summary": "앤트로픽이 '클로드' 데스크톱 앱에 사용자의 동의 없이 기기 정보를 수집하는 기능을 탑재한 문제로 집단소송에 직면했다. 앤트로픽은 논란이 일자 해당 기능을 제거하고 수집한 정보를 삭제하기로 했지만, 이용자들은 손해배상과 재발 방지 조치를 요구하고 나섰다.30일(현지시간) 미국 캘리포니아 북부 연방지방법원에는 앤트로픽을 상대로 한 집단소송 소장 2건이 접수됐다.텍사스주의 라이언 보스웰과 미시간주의 제임스 다우니가 제기한 소송은 앤트로픽이 일반적인 앱 업데이트를 통해 비공개 기기 검사 프로그램을 설치하고 이용자 동의 없이 컴퓨터를 검사",
+    "source": "AI타임스",
+    "region": "국내",
+    "published": "2027-01-01 15:07",
+    "published_sort": "2027-01-01T15:07:48+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+    "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+    "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+    "source": "Ars Technica",
+    "region": "해외",
+    "published": "2027-01-01 14:11",
+    "published_sort": "2027-01-01T14:11:07+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+    "source": "BleepingComputer",
+    "region": "해외",
+    "published": "2027-01-01 08:31",
+    "published_sort": "2027-01-01T13:31:39+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "exploit"
+    ]
+  },
+  {
+    "title": "“아이들 줄 세워 뺨 때리더라”…분노한 히딩크, 유소년 코치 멱살 잡은 사연",
+    "link": "https://www.etnews.com/20270101000104",
+    "summary": "2002년 한일 월드컵에서 한국 축구의 역사를 바꾼 거스 히딩크 감독이 지도자 생활 중 경험한 충격적인 일화를 공개했다. 유소년 선수들을 일렬로 세워놓고 차례로 뺨을 때리는 지도자를 목격한 뒤, 직접 훈련장에 들어가 이를 제지했다는 것이다. 영국 축구 전문 매체 포포투(FourFourTwo)는 지난달 31일(현지시간) 히딩크 감독과의 인터뷰를 공개했다. 세계 여러 국가와 구단에서 감독을 맡으며 경험한 축구 문화의 차이와 지도자로서 기억에 남는",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-01 22:30",
+    "published_sort": "2027-01-01T13:30:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "What to expect at CES 2027",
+    "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (m",
+    "source": "The Verge",
+    "region": "해외",
+    "published": "2027-01-01 08:25",
+    "published_sort": "2027-01-01T13:25:37+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "미 NIST, 양자내성암호 전환 일정 앞당겨…P-256·Ed25519는 2028년부터 신규 사용 불허",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210654",
+    "summary": "미국 국립표준기술연구소(NIST)가 2026년 12월 30일 양자내성암호(PQC) 전환 일정을 개정했다. 가장 먼저 교체를 권고한 대상은 P-256과 Ed25519를 포함한 384비트 미만 타원곡선 암호다.NIST는 이들 방식을 발표 즉시 ‘사용 비권장’으로 분류했고, 2028년 1월 1일부터는 새로운 정보를 보호하는 용도로 사용을 허용하지 않기로 했다. RSA와 P-384 이상 타원곡선 암호는 2029년 1월 1일부터 사용 비권장 단계에 들어간다.이번 개정은 미 국가정보국장실(ODNI), 국가사이버국장실(ONCD), 국가안보국(N",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-01 13:15",
+    "published_sort": "2027-01-01T13:15:42+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "[단독] 누적회원 124만 명 디지털 상품거래 플랫폼 ‘비단’ 해킹 정황…계좌·자산정보 유출 가능성",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210653",
+    "summary": "누적회원 124만 명, 누적 거래금액 2조 원 규모의 디지털 상품거래 플랫폼 ‘비단(Bdan)’에서 외부 해킹으로 고객 개인정보와 거래·자산정보 등이 유출됐을 가능성이 제기됐다. 특히 이용자의 로그인 상태를 유지하는 인증 토큰도 유출 가능 항목에 포함돼 추가적인 계정 도용과 부정거래 발생 여부가 주목된다.1일 데일리시큐가 비단 공식 홈페이지를 확인한 결과, 운영사인 비단골드(대표 김상민)는 지난해 12월 31일 개인정보 유출 관련 안내문을 게시하고 외부의 불법적인 시스템 접근으로 일부 고객의 개인정보가 유출됐을 가능성이 있다고 밝혔",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-01 13:07",
+    "published_sort": "2027-01-01T13:07:11+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹",
+      "정보 유출",
+      "개인정보 유출"
+    ]
+  },
+  {
+    "title": "[단독] 웅진 해킹, 임직원 계정 비밀번호도 유출…31일 추가 확인 공식 공지",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210652",
+    "summary": "IT 서비스 전문기업 웅진에서 발생한 개인정보 유출 사고와 관련해 전·현직 임직원의 업무시스템 계정 비밀번호도 유출된 사실이 추가로 확인됐다.1일 데일리시큐가 웅진IT 공식 홈페이지를 확인한 결과, 회사는 지난해 12월 23일 게시한 개인정보 유출 안내문을 31일 수정하고 WPMS 계정의 암호화된 비밀번호가 추가로 유출됐다고 밝혔다.■ 전·현직 임직원 개인정보 유출…전체 사용자 비밀번호 초기화웅진에 따르면 개인정보 유출 사고는 2026년 12월 10일 발생한 것으로 추정된다. 외부 공격자의 불법적인 접근으로 회사가 관리하던 일부 전",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-01 13:02",
+    "published_sort": "2027-01-01T13:02:20+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹",
+      "정보 유출",
+      "개인정보 유출"
+    ]
+  },
+  {
+    "title": "Strange prehistoric squid was the chunkiest of its kind",
+    "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+    "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+    "source": "Ars Technica",
+    "region": "해외",
+    "published": "2027-01-01 13:00",
+    "published_sort": "2027-01-01T13:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "연세대, 31일 미래캠퍼스도 해킹 피해 공식 확인…주민등록번호·학적정보 유출",
+    "link": "https://www.dailysecu.com/news/articleView.html?idxno=210651",
+    "summary": "연세대학교에서 개인정보 유출 사고가 잇따르고 있는 가운데 미래캠퍼스에서도 외부 해킹 공격으로 구성원들의 주민등록번호와 학적정보 등이 유출된 사실이 확인됐다.1일 데일리시큐가 연세대학교 미래캠퍼스 공식 홈페이지를 확인한 결과, 대학 측은 지난해 12월 31일 ‘개인정보 유출 사실 안내 및 사과문(미래캠퍼스)’을 게시하고 외부 비인가자의 교내 홈페이지 불법 접근으로 일부 구성원의 개인정보가 유출됐다고 밝혔다.특히 이번 사고 발생 시점은 12월 29일로, 앞서 12월 24일 발생한 연세대학교 대표 홈페이지 및 연세포털 침해사고와는 시점이",
+    "source": "데일리시큐",
+    "region": "국내",
+    "published": "2027-01-01 12:56",
+    "published_sort": "2027-01-01T12:56:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹",
+      "침해사고",
+      "정보 유출"
+    ]
+  },
+  {
     "title": "[신년사] 김성수 SKB 대표 \"변화 두려워하지 말자...신사업 기반 마련 가능\"",
     "link": "https://www.techm.kr/news/articleView.html?idxno=158843",
     "summary": "SK브로드밴드가 인공지능(AI) 및 데이터센터(DC) 사업을 대체할 수 있는 새로운 성장동력 마련을 올해의 화두로 삼았다.SK브로드밴드는 올해 통신방송사 SK브로드밴드와 DC 회사 SK호라이즌으로 분할 예정이다. SK브로드밴드만 보면 불확실성이 확대했다. 김성수 SK브로드밴드 대표의 2027년 신년사도 위기감을 반영했다. '변화'라는 단어가 곳곳에 등장했다.1일 SK브로드밴드는 김성수 대표의 신년사를 공개했다.김 대표는 \"창립 30주년의 저력 위에 과감한 혁신을 더해 새로운 30년을 여는 '새로운 브로드밴드'를 만들어가자\"라며 \"각",
@@ -40,6 +1355,23 @@
       "정보 유출",
       "개인정보 유출"
     ]
+  },
+  {
+    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+    "source": "Ars Technica",
+    "region": "해외",
+    "published": "2027-01-01 12:00",
+    "published_sort": "2027-01-01T12:00:59+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
   },
   {
     "title": "[신년사] 정재헌 SKT 대표 \"신뢰 바탕 '통신·AI' 성과 본격화\"",
@@ -190,6 +1522,26 @@
     ]
   },
   {
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no long",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2027-01-01 17:00",
+    "published_sort": "2027-01-01T11:30:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "vulnerabilit",
+      "exploit"
+    ]
+  },
+  {
     "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=219090",
     "summary": "엔비디아가 전 세계 신규 AI 칩의 연산 능력 공급량에서 63%의 점유율을 기록한 것으로 나타났다. 자체 개발한 텐서처리장치(TPU)를 앞세운 구글도 25%를 차지, 엔비디아 중심의 AI 반도체 시장에서 강력한 경쟁자로 부상했다.AI 연구기관 에포크 AI(Epoch AI)가 31일(현지시간) 업데이트한 시장 점유율 자료에 따르면, 지난해 2분기 엔비디아의 AI 칩 연산 능력 공급 점유율은 63%로 집계됐다.구글은 25%로 뒤를 이었으며, 아마존 5%, AMD 4%, 화웨이 3%, 중국 캠브리콘 1% 미만 순이었다. 엔비디아와 구글",
@@ -228,6 +1580,42 @@
     ]
   },
   {
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-te",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2027-01-01 16:50",
+    "published_sort": "2027-01-01T11:20:28+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "vulnerabilit"
+    ]
+  },
+  {
+    "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+    "link": "https://www.etnews.com/20270101000106",
+    "summary": "테슬라가 31일(현지시간) 소셜미디어 엑스(X)를 통해 휴머노이드 로봇 '옵티머스 3세대'를 공개했다. 2023년 12월 2세대 공개 이후 3년 만에 선보인 모델이다. 테슬라는 이날 2분 39초 기술 시연 영상을 게재하며 “원격 조종이 없는 자율 작동이며 오로지 카메라와 인공지능(AI)에 기반해 움직인다”고 밝혔다. 영상에서 가장 눈길을 끈 장면은 옵티머스 두 대가 축구를 하는 모습이다. 공을 드리블하고 수비하며 슛까지 시도하는 등 이전보다 정",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-01 20:18",
+    "published_sort": "2027-01-01T11:18:29+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
     "title": "국내 연구진, 기억·추론·행동 통합한 로봇 AI 공개...학습 GPU 시간 82분의 1",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=219085",
     "summary": "국내 연구진이 물체를 움직이는 능력뿐 아니라 이전에 관찰한 정보를 기억하고 행동 결과를 토대로 판단하는 능력까지 갖춘 소형 로봇 AI를 개발했다. 90억개의 매개변수로 기존 로봇 전문 AI의 성능을 앞서면서도 로봇 제어 학습에 필요한 GPU 사용 시간을 82분의 1 수준으로 줄였다.마음AI와 서울대, KAIST, 스위스 취리히연방공대 공동 연구진은 30일 온라인 아카이브를 통해 90억 매개변수 규모의 로봇 제어용 시각언어모델(VLM) 'WoRV-0'을 공개했다.기존 로봇 AI는 물체를 집거나 옮기는 동작에는 능숙하지만, 앞서 수행한",
@@ -238,6 +1626,23 @@
     "collected_at": "2027-01-01 03:27",
     "tags": [
       "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "테슬라, 새해 첫날 모델3·Y 가격 최대 170만원 인상",
+    "link": "https://www.etnews.com/20270101000105",
+    "summary": "테슬라가 새해 첫날 모델3와 모델Y 일부 트림의 국내 판매가격을 최대 170만원 인상했다. 테슬라코리아 공식 홈페이지에 따르면 모델3와 모델Y의 6개 트림 중 4개 트림의 판매 가격이 지난 달보다 110만~170만원(1.83~2.43%) 올랐다. 두 차종의 가격 인상은 7월 이후 6개월 만이다. 인상 폭은 모델3 고성능 모델 퍼포먼스 사륜구동(AWD)과 6인승 인기 모델 모델Y L이 170만원으로 가장 크다. 판매가는 각각 7169만원, 746",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-01 20:14",
+    "published_sort": "2027-01-01T11:14:02+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
     ],
     "flag": false,
     "flag_hits": [],
@@ -281,6 +1686,23 @@
     "sec_hits": []
   },
   {
+    "title": "文, 김민석에 당내 화합 주문…“대학생 선동·오도됐다 규정하면 안돼”",
+    "link": "https://www.etnews.com/20270101000102",
+    "summary": "문재인 전 대통령이 김민석 더불어민주당 대표에게 당내 단결과 청년층과의 소통을 주문했다. 수출과 성장률 등 거시경제 성과를 긍정적으로 평가하면서도 양극화 문제에 관심을 기울여야 한다고 강조했다. 김 대표는 1일 새해를 맞아 경남 양산 평산마을을 찾아 문 전 대통령을 예방했다. 한병도 원내대표 등 민주당 지도부도 동행했다. 문 전 대통령은 최근 대학가에서 조희대 대법원장 탄핵 규탄 움직임이 이어지는 것과 관련해 “충분히 그들의 말에 귀 기울여 소",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-01 19:48",
+    "published_sort": "2027-01-01T10:48:16+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
     "title": "미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=219088",
     "summary": "미국 뉴욕과 캘리포니아 등 최소 6개 주에서 새해부터 AI 관련 규제 법률이 시행된다. 트럼프 행정부의 규제 완화 정책에도 주정부가 앞다퉈 AI 규제를 도입한 데 이어, 중간선거에서 승리한 민주당도 의회 차원의 AI 기업 감독을 강화할 움직임을 보이고 있다.미국 AI 규제 관련 단체인 투명성연합에 따르면 지난해 1월부터 10월15일까지 미국 30개 주에서 115개의 AI 관련 법률이 제정됐다. 이는 2025년 조사 당시 73개에서 약 58% 증가한 수치로, 올해부터 이들 법률이 잇따라 시행된다.대표적으로 뉴욕주는 1일(현지시간)부터",
@@ -292,6 +1714,23 @@
     "tags": [
       "법규/정책",
       "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and ar",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2027-01-01 16:02",
+    "published_sort": "2027-01-01T10:32:44+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
     ],
     "flag": false,
     "flag_hits": [],
@@ -425,6 +1864,23 @@
     "sec_hits": [
       "해킹"
     ]
+  },
+  {
+    "title": "“12억 집 사느니 월세 100만원에 100년이 이득”…'자가 포기' 주장에 “이게 맞냐?”",
+    "link": "https://www.etnews.com/20270101000090",
+    "summary": "12억원짜리 아파트를 사는 대신 매달 100만원의 월세를 내는 것이 더 합리적일까. 한국의 가파른 주택가격과 대출 규제가 맞물리면서 내 집 마련의 경제성을 둘러싼 논쟁이 확산하고 있다. 주택을 반드시 소유해야 한다는 전통적인 인식에서 벗어나 임차를 유지하면서 여유자금을 투자하는 것이 더 효율적이라는 주장이 힘을 얻고 있다. 직장인 익명 커뮤니티 블라인드에 올라온 한 게시글이 논쟁의 불씨가 됐다. 작성자는 월세 100만원을 1년간 내면 1200만",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-01 18:35",
+    "published_sort": "2027-01-01T09:35:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
   },
   {
     "title": "VMware vCenter 취약점 실제 해킹에 악용…가상화 관리 서버 장악 위험",
@@ -611,6 +2067,27 @@
     "sec_hits": []
   },
   {
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and a",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2027-01-01 12:32",
+    "published_sort": "2027-01-01T07:02:29+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "vulnerabilit",
+      "breach",
+      "exploited"
+    ]
+  },
+  {
     "title": "[디깅노트] 최태원 대한상의 회장이 꿈꾸는 '아시안 유니언'",
     "link": "https://www.bloter.net/news/articleView.html?idxno=682910",
     "summary": "1950년 5월9일 프랑스 외무장관 로베르 쉬망은 파리에서 파격적인 제안을 내놨다. 프랑스와 서독의 석탄·철강 생산을 공동 관리하자는 것이었다. 독일군이 파리에서 물러난 지 6년이 채 지나지 않은 때였다. 석탄과 철강은 당시 전쟁 수행에 필수적인 전략물자였다. 두 나라가 전쟁에 필요한 자원을 공동 관리해 전쟁 재발을 물리적으로 불가능하게 만들겠다는 구상이었다. 훗날 유럽연합(EU)의 초석이 된 '쉬망 선언'이다. 76년이 지난 지금 한국 재계의 수장이 동해를 사이에 두고 비슷한 구상을 하고 있다. 상대는 일본이다. 최태원이 꿈꾸는",
@@ -628,6 +2105,25 @@
     "sec_hits": []
   },
   {
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2027-01-01 12:24",
+    "published_sort": "2027-01-01T06:54:38+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "breach"
+    ]
+  },
+  {
     "title": "'그록 5' 베타 출시...지능 25점 상승하며 \"AI 3강\" 진입",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=219081",
     "summary": "일론 머스크 CEO의 스페이스X가 구글의 최상위 AI 모델과 대등한 성능을 갖춘 '그록 5'를 출시했다. 이전 모델 대비 종합 지능 점수가 25점이나 상승한 데다 작업 비용은 최대 89% 줄이며, 최상위 AI 모델 경쟁에 복귀했다.스페이스XSI는 31일(현지시간) 코딩과 엔지니어링, 지식 업무에 특화한 차세대 AI 모델 그록 5를 베타 출시한다고 발표했다.앞서 머스크 CEO는 1조8000억개 매개변수 규모의 루프 모델을 당초 올해 1월 '그록 4.9'로 출시할 예정이었으나, 성능이 예상보다 뛰어나자 '그록 4.8'로 앞당겨 출시하겠",
@@ -643,6 +2139,23 @@
     "flag_hits": [
       "베타 출시"
     ],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "삼전닉스 물린 개미들…“새해 1월 저평가주 반등” 20년 데이터 나왔다",
+    "link": "https://www.etnews.com/20270101000092",
+    "summary": "국내 증시에서 밸류에이션이 낮은 기업들이 연초 상대적으로 높은 수익률을 기록하는 경향이 있다는 분석이 나왔다. 삼성전자와 SK하이닉스의 12개월 예상 주가수익비율(PER)이 각각 2배대로 떨어진 가운데, 실적 둔화 우려가 주가에 상당 부분 반영됐다는 점에서 반등 가능성에 시장의 관심이 쏠리고 있다. 아시아경제에 따르면 하나증권이 2007년부터 2026년까지 1월 증시에서 기업별 주가 흐름을 분석한 결과, PER 또는 주가순자산비율(PBR) 하위",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-01 15:39",
+    "published_sort": "2027-01-01T06:39:32+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
     "sec": false,
     "sec_hits": []
   },
@@ -682,6 +2195,27 @@
     "sec_hits": []
   },
   {
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vuln",
+    "source": "The Hacker News",
+    "region": "해외",
+    "published": "2027-01-01 11:17",
+    "published_sort": "2027-01-01T05:47:13+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "cve-2026-160777",
+      "exploitation",
+      "security flaw"
+    ]
+  },
+  {
     "title": "2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다",
     "link": "https://www.aitimes.com/news/articleView.html?idxno=219080",
     "summary": "지난 몇 년간 연말·연초의 AI 전망은 기술이 어디까지 발전할지에 집중됐습니다. 에이전트가 등장하고, 개인 비서가 사람을 대신해 일하며, 로봇이 현실의 작업을 수행할 것이라는 예측이 대표적입니다.2027년을 앞두고 나온 전망에서는 질문이 달라지고 있습니다. AI가 무엇을 할 수 있는지와 함께, 그 능력이 산업과 일상을 얼마나 빠르게 바꾸고 사회는 어떻게 대응해야 하는지가 핵심으로 떠올랐습니다.투자자 엘라드 길의 글 'AI 10X in 2027'은 이런 분위기를 담고 있습니다. 그는 AI의 발전 속도를 사회의 이해와 도입이 따라가지",
@@ -692,6 +2226,61 @@
     "collected_at": "2027-01-01 03:27",
     "tags": [
       "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
+    "link": "https://www.etnews.com/20270101000088",
+    "summary": "서울대학교 학내 구성원이 사용하는 구글 이메일 서비스에서 개인정보 유출 사고가 발생했다. 지난해 중앙도서관 홈페이지 해킹으로 개인정보가 유출된 데 이어 한 달여 만에 또다시 침해 사고가 이어졌다. 연세대와 경희대에서도 잇따라 해킹 피해가 확인되는 등 대학을 대상으로 한 사이버 공격이 확산하고 있다. 서울대는 이메일 서비스 유지보수 업체인 에쓰비씨테크놀러지가 침해 사고를 당해 일부 이용자의 개인정보가 유출됐다고 1일 밝혔다. 사고는 지난달 30일",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-01 14:38",
+    "published_sort": "2027-01-01T05:38:34+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": true,
+    "sec_hits": [
+      "해킹",
+      "침해 사고",
+      "정보 유출"
+    ]
+  },
+  {
+    "title": "정용진, 트럼프 신년행사 참석…머스크·루비오 등 美 정·재계 인사와 교류",
+    "link": "https://www.etnews.com/20270101000083",
+    "summary": "정용진 신세계그룹 회장이 도널드 트럼프 미국 대통령이 주최한 신년맞이 행사에 참석하며 새해 첫 글로벌 경영 행보에 나섰다. 미국 정·재계 주요 인사들과 경제 현안을 논의하고 첨단산업 분야의 사업 협력 기회를 모색했다. 1일 신세계그룹에 따르면 정 회장은 지난해 12월 31일(현지시간) 미국 플로리다주 마러라고 리조트에서 열린 트럼프 대통령의 신년맞이 행사에 참석했다. 이날 행사에는 일론 머스크 테슬라·스페이스X 최고경영자(CEO)와 마코 루비오",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-01 13:40",
+    "published_sort": "2027-01-01T04:40:15+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "李대통령, 새해 첫 일정 현충원 참배…“함께 성장하는 대한민국”",
+    "link": "https://www.etnews.com/20270101000072",
+    "summary": "이재명 대통령이 2027년 정미년 새해 첫 공식 일정으로 국립서울현충원을 참배했다. 이 대통령은 1일 오전 8시 한성숙 국무총리와 국무위원, 임광현 대통령 비서실장을 비롯한 청와대 참모진 등 정부 인사 48명과 함께 국립서울현충원을 찾았다. 이 대통령은 현충탑에 헌화·분향한 뒤 묵념하며 순국선열과 호국영령의 넋을 기렸다. 참배를 마친 이 대통령은 방명록에 “함께 행복한 나라, 함께 성장하는 대한민국”이라고 적었다. 김성완 청와대 대변인은 서면",
+    "source": "전자신문",
+    "region": "국내",
+    "published": "2027-01-01 12:17",
+    "published_sort": "2027-01-01T03:17:45+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "기타"
     ],
     "flag": false,
     "flag_hits": [],
@@ -3582,6 +5171,23 @@
     "sec_hits": []
   },
   {
+    "title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+    "link": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+    "summary": "Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.",
+    "source": "Smashing Magazine",
+    "region": "해외",
+    "published": "2026-12-31 09:00",
+    "published_sort": "2026-12-31T09:00:00+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
     "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
     "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There",
@@ -5180,6 +6786,23 @@
     "collected_at": "2026-12-31 03:19",
     "tags": [
       "기타"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+    "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+    "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is ",
+    "source": "The Verge",
+    "region": "해외",
+    "published": "2026-12-30 12:29",
+    "published_sort": "2026-12-30T17:29:23+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "AI/신기술"
     ],
     "flag": false,
     "flag_hits": [],
@@ -25104,6 +26727,24 @@
     "tags": [
       "AI/신기술",
       "UI/UX"
+    ],
+    "flag": false,
+    "flag_hits": [],
+    "sec": false,
+    "sec_hits": []
+  },
+  {
+    "title": "Meet the new tech laws of 2027",
+    "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model comp",
+    "source": "The Verge",
+    "region": "해외",
+    "published": "2026-12-23 17:19",
+    "published_sort": "2026-12-23T22:19:03+00:00",
+    "collected_at": "2027-01-02 03:01",
+    "tags": [
+      "법규/정책",
+      "AI/신기술"
     ],
     "flag": false,
     "flag_hits": [],
